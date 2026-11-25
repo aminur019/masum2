@@ -1,0 +1,2229 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#263D2B">
+<title>Shopner Ponno — ১০০% খাঁটি অর্গানিক ফুড | খামার থেকে আপনার টেবিলে</title>
+<meta name="description" content="Shopner Ponno — বাংলাদেশের প্রিমিয়াম অর্গানিক ফুড শপ। খাঁটি মধু, ঘি, চাল, মসলা — ল্যাব টেস্টেড, সারা বাংলাদেশে ক্যাশ অন ডেলিভারি।">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: {
+      forest: {50:'#f2f5f1',100:'#e0e8dd',200:'#c2d2bb',300:'#9cb590',400:'#789569',500:'#5a7a4a',600:'#435e37',700:'#364a2d',800:'#263D2B',900:'#1c2e20',950:'#0f1a12'},
+      olive: {50:'#f7f8f3',100:'#ebeee0',200:'#d6ddc2',300:'#b8c39c',400:'#9aa87a',500:'#71875A',600:'#5f7349',700:'#4c5c3b',800:'#3f4b32',900:'#36402c'},
+      cream: {50:'#fdfcf8',100:'#FAF6F0',200:'#E8D9B9',300:'#dcc79b',400:'#c9ad78',500:'#B77B42',600:'#9c6432',700:'#7e4f28',800:'#5f3c22'},
+      ivory:'#FAF6F0', earth:'#B77B42', ink:'#1a1a1a'
+    },
+    fontFamily:{ sans:['Manrope','Hind Siliguri','sans-serif'], display:['Sora','Hind Siliguri','sans-serif'], bn:['Hind Siliguri','sans-serif'] },
+    boxShadow:{
+      'soft':'0 1px 2px rgba(26,26,26,0.04), 0 4px 12px rgba(26,26,26,0.05)',
+      'card':'0 1px 3px rgba(26,26,26,0.04), 0 8px 24px -6px rgba(26,26,26,0.08)',
+      'lift':'0 20px 40px -12px rgba(38,61,43,0.18), 0 8px 16px -8px rgba(38,61,43,0.10)'
+    }
+  }}
+}
+</script>
+
+<style>
+  :root{ --forest:#263D2B; --olive:#71875A; --cream:#E8D9B9; --ivory:#FAF6F0; --earth:#B77B42; }
+  *{ -webkit-tap-highlight-color: transparent; }
+  html{ scroll-behavior:smooth; scroll-padding-top:88px; }
+  body{ font-family:'Hind Siliguri','Manrope',sans-serif; line-height:1.65; background:var(--ivory); color:#1a1a1a; overflow-x:hidden; }
+  h1,h2,h3,h4{ line-height:1.22; font-weight:700; letter-spacing:-0.01em; }
+  .font-display{ font-family:'Sora','Hind Siliguri',sans-serif; letter-spacing:-0.02em; }
+  button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible{ outline:2px solid var(--olive); outline-offset:2px; border-radius:6px; }
+  ::-webkit-scrollbar{ width:8px; height:8px; }
+  ::-webkit-scrollbar-thumb{ background:#d6d3d1; border-radius:8px; }
+  ::-webkit-scrollbar-thumb:hover{ background:#a8a29e; }
+  .no-scrollbar::-webkit-scrollbar{ display:none; }
+  .no-scrollbar{ -ms-overflow-style:none; scrollbar-width:none; }
+  .reveal{ opacity:0; transform:translateY(24px); transition:opacity .7s cubic-bezier(.22,1,.36,1), transform .7s cubic-bezier(.22,1,.36,1); }
+  .reveal.active{ opacity:1; transform:none; }
+  @media (prefers-reduced-motion:reduce){ *, *::before, *::after{ animation-duration:.01ms!important; transition-duration:.01ms!important; scroll-behavior:auto!important; } .reveal{ opacity:1; transform:none; } }
+  .hero-slide{ position:absolute; inset:0; opacity:0; transform:scale(1.04); transition:opacity 1s ease, transform 1.4s ease; pointer-events:none; }
+  .hero-slide.active{ opacity:1; transform:scale(1); pointer-events:auto; }
+  .marquee{ animation:marquee 32s linear infinite; }
+  @keyframes marquee{ from{transform:translateX(0)} to{transform:translateX(-50%)} }
+  .marquee:hover{ animation-play-state:paused; }
+  .float{ animation:float 6s ease-in-out infinite; }
+  @keyframes float{ 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+  .product-card{ transition:transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s; }
+  .product-card:hover{ transform:translateY(-4px); box-shadow:0 20px 40px -12px rgba(38,61,43,.16), 0 8px 16px -8px rgba(38,61,43,.10); }
+  .zoom-card img{ transition:transform .8s cubic-bezier(.22,1,.36,1); }
+  .zoom-card:hover img{ transform:scale(1.06); }
+  .glass{ background:rgba(250,246,240,.88); backdrop-filter:blur(18px) saturate(1.5); -webkit-backdrop-filter:blur(18px) saturate(1.5); }
+  .field{ width:100%; border:1.5px solid #e5dfd2; background:#fff; border-radius:12px; padding:12px 14px; font-size:14.5px; transition:all .2s; outline:none; font-family:inherit; color:#1a1a1a; }
+  .field:focus{ border-color:var(--olive); box-shadow:0 0 0 4px rgba(113,135,90,.14); }
+  .field::placeholder{ color:#a8a29e; }
+  .field.error{ border-color:#dc2626; background:#fef2f2; }
+  .field.error:focus{ box-shadow:0 0 0 4px rgba(220,38,38,.12); }
+  .field-msg{ font-size:11.5px; color:#dc2626; margin-top:4px; display:none; }
+  .field-msg.show{ display:block; }
+  .btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; font-weight:600; border-radius:9999px; transition:all .2s; cursor:pointer; user-select:none; font-family:inherit; min-height:44px; border:none; }
+  .btn:active{ transform:scale(.98); }
+  .btn:disabled{ opacity:.55; cursor:not-allowed; transform:none; }
+  .btn-primary{ background:var(--forest); color:#fff; padding:12px 26px; }
+  .btn-primary:hover:not(:disabled){ background:#1c2e20; box-shadow:0 8px 24px -8px rgba(38,61,43,.5); }
+  .btn-accent{ background:var(--earth); color:#fff; padding:12px 26px; }
+  .btn-accent:hover:not(:disabled){ background:#9c6432; box-shadow:0 8px 24px -8px rgba(183,123,66,.5); }
+  .btn-ghost{ background:transparent; color:var(--forest); padding:12px 22px; border:1.5px solid #ddd4c0; }
+  .btn-ghost:hover:not(:disabled){ background:#f5efe3; border-color:#c9ad78; }
+  .nav-link{ position:relative; padding:6px 0; transition:color .2s; color:#3f3f3f; }
+  .nav-link::after{ content:''; position:absolute; left:0; bottom:0; width:0; height:2px; background:var(--olive); transition:width .3s ease; border-radius:2px; }
+  .nav-link:hover::after, .nav-link.active::after{ width:100%; }
+  .nav-link:hover, .nav-link.active{ color:var(--forest); }
+  .cat-btn{ transition:all .25s; cursor:pointer; border:1.5px solid #e8d9b9; background:#fff; color:#4b4b4b; font-family:inherit; }
+  .cat-btn:hover{ border-color:var(--olive); background:#f7f8f3; color:var(--forest); }
+  .cat-btn.active{ background:var(--forest); color:#fff; border-color:var(--forest); box-shadow:0 6px 16px -6px rgba(38,61,43,.5); }
+  .hero-dot{ height:4px; border-radius:4px; background:rgba(255,255,255,.45); transition:all .4s; cursor:pointer; border:none; padding:0; }
+  .hero-dot.active{ background:#fff; width:40px; }
+  .hero-dot:not(.active){ width:16px; }
+  .modal-inner{ animation:modalIn .32s cubic-bezier(.22,1,.36,1); }
+  @keyframes modalIn{ from{opacity:0; transform:scale(.96) translateY(10px)} to{opacity:1; transform:none} }
+  #toast{ transition:all .3s cubic-bezier(.22,1,.36,1); transform:translate(-50%, 20px); }
+  .ship-progress{ height:6px; background:#e8d9b9; border-radius:999px; overflow:hidden; }
+  .ship-progress > div{ height:100%; background:linear-gradient(90deg,var(--olive),var(--forest)); border-radius:999px; transition:width .5s ease; }
+  .tab-btn{ transition:all .2s; cursor:pointer; border-bottom:2.5px solid transparent; font-family:inherit; background:none; border-top:none; border-left:none; border-right:none; }
+  .tab-btn.active{ border-color:var(--forest); color:var(--forest); font-weight:700; }
+  .tab-content{ display:none; }
+  .tab-content.active{ display:block; animation:tabFade .3s ease; }
+  @keyframes tabFade{ from{opacity:0; transform:translateY(6px)} to{opacity:1; transform:none} }
+  .star-input{ cursor:pointer; font-size:30px; color:#ddd4c0; transition:all .15s; line-height:1; }
+  .star-input.active{ color:#f59e0b; }
+  .star-input:hover{ transform:scale(1.1); }
+  .star{ color:#f59e0b; }
+  .drawer{ transition:transform .4s cubic-bezier(.22,1,.36,1); }
+  .copy-flash{ background:var(--forest)!important; color:#fff!important; border-color:var(--forest)!important; }
+
+  /* ✅ PDF FIX: transform ব্যবহার (visibility:hidden নয়) */
+  #invoiceTemplateWrap{
+    position:fixed;
+    left:0;
+    top:0;
+    width:794px;
+    z-index:-1;
+    pointer-events:none;
+    overflow:visible;
+    transform:translateX(-200%);
+  }
+  #invoiceTemplate{
+    width:794px;
+    background:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  #scrollTop{ transition:all .3s; }
+  @media (max-width:767px){ #productModal .modal-inner{ max-height:100dvh; border-radius:0; } .modal-scroll{ max-height:calc(100dvh - 132px); overflow-y:auto; -webkit-overflow-scrolling:touch; } }
+  @media (min-width:1024px){ #heroSlides{ height:640px; } }
+  @media (min-width:641px) and (max-width:1023px){ #heroSlides{ height:560px; } }
+  @media (max-width:640px){ #heroSlides{ height:560px; } }
+  ::selection{ background:#c2d2bb; color:#1c2e20; }
+  .divider{ height:1px; background:linear-gradient(90deg,transparent,#e5dfd2,transparent); }
+  .line-clamp-2{ display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .line-clamp-3{ display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+  @supports(padding:max(0px)){ .safe-bottom{ padding-bottom:max(16px, env(safe-area-inset-bottom)); } }
+  #mobileMenuOverlay{ transition:opacity .3s ease, visibility .3s ease; }
+  #mobileMenuPanel{ transition:transform .4s cubic-bezier(.22,1,.36,1); }
+  #mobileMenuOverlay.hidden #mobileMenuPanel{ transform:translateX(-100%); }
+  #mobileMenuOverlay:not(.hidden) #mobileMenuPanel{ transform:translateX(0); }
+  .mobile-menu-item{ display:flex; align-items:center; gap:14px; padding:14px 18px; border-radius:14px; font-weight:600; font-size:15px; color:#263D2B; transition:all .2s; text-decoration:none; border:1px solid transparent; }
+  .mobile-menu-item:hover, .mobile-menu-item:active{ background:#f7f8f3; border-color:#e8d9b9; transform:translateX(4px); }
+  .mobile-menu-item .menu-icon{ width:38px; height:38px; border-radius:12px; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,#ebeee0,#d6ddc2); color:#435e37; font-size:15px; flex-shrink:0; }
+  .spin{ animation:spin 1s linear infinite; }
+  @keyframes spin{ to{transform:rotate(360deg)} }
+  .promo-success{ background:#f0fdf4; border-color:#86efac; }
+  .promo-error{ background:#fef2f2; border-color:#fca5a5; }
+</style>
+</head>
+<body>
+
+<div id="scrollProgress" class="fixed top-0 left-0 h-[3px] bg-gradient-to-r from-olive-500 via-forest-800 to-earth z-[100] transition-all duration-100" style="width:0%"></div>
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[200] focus:bg-forest-800 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">Skip to content</a>
+
+<!-- ANNOUNCEMENT -->
+<div class="bg-forest-800 text-cream-100 text-[12.5px] py-2 overflow-hidden relative" role="region" aria-label="Announcements">
+  <div class="flex whitespace-nowrap marquee gap-10 w-max font-medium tracking-wide">
+    <span class="flex items-center gap-2"><i class="fa-solid fa-truck-fast text-olive-400" aria-hidden="true"></i> সারা বাংলাদেশে ক্যাশ অন ডেলিভারি</span>
+    <span class="text-olive-600" aria-hidden="true">•</span>
+    <span class="flex items-center gap-2"><i class="fa-solid fa-shield-halved text-earth" aria-hidden="true"></i> ১০০% খাঁটি — ভেজাল প্রমাণে টাকা ফেরত</span>
+    <span class="text-olive-600" aria-hidden="true">•</span>
+    <span class="flex items-center gap-2"><i class="fa-brands fa-whatsapp text-olive-400" aria-hidden="true"></i> WhatsApp: +8801971-172307</span>
+    <span class="text-olive-600" aria-hidden="true">•</span>
+    <span class="flex items-center gap-2"><i class="fa-solid fa-gift text-earth" aria-hidden="true"></i> ১০০০৳+ অর্ডারে ডেলিভারি ফ্রি</span>
+    <span class="text-olive-600" aria-hidden="true">•</span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header id="siteHeader" class="sticky top-0 z-50 glass border-b border-cream-200/50 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-4 lg:px-6 flex items-center justify-between h-[68px] gap-3">
+    <div class="flex items-center gap-2">
+      <button onclick="toggleMenu()" class="lg:hidden w-10 h-10 rounded-full bg-cream-100 hover:bg-cream-200 flex items-center justify-center text-lg transition" aria-label="মেনু খুলুন" aria-expanded="false" id="menuBtn">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <a href="#home" class="flex items-center gap-2.5 shrink-0 mx-auto lg:mx-0">
+        <img
+          src="https://cdn.jsdelivr.net/gh/aminur019/masum@main/img/logo.png"
+          class="absolute left-1/2 -translate-x-1/2 lg:static lg:translate-x-0 w-[100px]"
+          alt="Shopner Ponno"
+          crossorigin="anonymous"
+          loading="lazy">
+      </a>
+    </div>
+
+    <nav class="hidden lg:flex items-center gap-8 font-semibold text-[14px]" aria-label="Primary">
+      <a href="#home" class="nav-link active">হোম</a>
+      <a href="#products" class="nav-link">প্রোডাক্ট</a>
+      <a href="#about" class="nav-link">আমাদের গল্প</a>
+      <a href="#reviews" class="nav-link">রিভিউ</a>
+      <a href="#upcoming" class="nav-link">আপকামিং</a>
+      <a href="#contact" class="nav-link">যোগাযোগ</a>
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <div class="hidden md:flex items-center bg-cream-100 border border-cream-200 focus-within:bg-white focus-within:border-olive-400 rounded-full px-3.5 py-2 w-[220px] transition-all">
+        <i class="fa-solid fa-magnifying-glass text-stone-500 text-sm" aria-hidden="true"></i>
+        <input id="searchInput" oninput="filterProducts()" placeholder="খুঁজুন..." class="outline-none text-sm px-2.5 w-full bg-transparent placeholder:text-stone-500 text-forest-800" aria-label="প্রোডাক্ট খুঁজুন">
+        <button onclick="clearSearch()" id="clearSearchBtn" class="hidden text-stone-500 hover:text-forest-800 text-xs w-6 h-6 flex items-center justify-center" aria-label="সার্চ মুছুন"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+      </div>
+      <button onclick="openDrawer('wishlistDrawer')" class="relative w-10 h-10 rounded-full bg-cream-100 hover:bg-rose-50 flex items-center justify-center text-forest-800 hover:text-rose-500 transition" aria-label="উইশলিস্ট">
+        <i class="fa-regular fa-heart text-[15px]" aria-hidden="true"></i>
+        <span id="wishCount" class="absolute -top-1 -right-1 bg-rose-500 text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center ring-2 ring-white">0</span>
+      </button>
+      <button onclick="openDrawer('cartDrawer')" class="relative w-10 h-10 rounded-full bg-forest-800 hover:bg-forest-900 text-white flex items-center justify-center shadow-lg shadow-forest-900/20 transition" aria-label="কার্ট">
+        <i class="fa-solid fa-bag-shopping text-[15px]" aria-hidden="true"></i>
+        <span id="cartCount" class="absolute -top-1 -right-1 bg-earth text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center ring-2 ring-white">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU DRAWER -->
+<div id="mobileMenuOverlay" class="fixed inset-0 z-[95] hidden lg:hidden">
+  <div class="absolute inset-0 bg-forest-950/60 backdrop-blur-sm" onclick="toggleMenu()" aria-hidden="true"></div>
+  <div id="mobileMenuPanel" class="absolute left-0 top-0 h-full w-[85%] max-w-[340px] bg-ivory shadow-2xl overflow-y-auto flex flex-col">
+    <div class="bg-gradient-to-br from-forest-800 via-forest-700 to-forest-900 px-5 py-6 relative overflow-hidden shrink-0">
+      <div class="absolute -right-10 -top-10 w-40 h-40 bg-white/5 rounded-full" aria-hidden="true"></div>
+      <div class="relative flex items-center justify-between">
+        <a href="#home" class="flex items-center justify-center md:justify-start w-full md:w-auto">
+          <img
+            src="https://cdn.jsdelivr.net/gh/aminur019/masum@main/img/logo.png"
+            class="w-[110px] h-auto"
+            alt="Shopner Ponno"
+            crossorigin="anonymous"
+            loading="lazy">
+        </a>
+        <button onclick="toggleMenu()" class="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center transition" aria-label="বন্ধ করুন"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+      </div>
+      <p class="relative mt-4 text-cream-200/85 text-[12.5px] leading-snug"><i class="fa-solid fa-leaf text-olive-400 mr-1.5" aria-hidden="true"></i> ১০০% খাঁটি অর্গানিক ফুড — খামার থেকে সরাসরি আপনার টেবিলে</p>
+    </div>
+    <nav class="flex-1 px-3 py-4">
+      <p class="px-3 text-[10.5px] uppercase tracking-[2px] text-olive-600 font-bold mb-2">মেনু</p>
+      <a href="#home" onclick="toggleMenu()" class="mobile-menu-item"><span class="menu-icon"><i class="fa-solid fa-house" aria-hidden="true"></i></span><span>হোম</span><i class="fa-solid fa-chevron-right ml-auto text-stone-400 text-xs" aria-hidden="true"></i></a>
+      <a href="#products" onclick="toggleMenu()" class="mobile-menu-item"><span class="menu-icon"><i class="fa-solid fa-box-open" aria-hidden="true"></i></span><span>প্রোডাক্ট</span><i class="fa-solid fa-chevron-right ml-auto text-stone-400 text-xs" aria-hidden="true"></i></a>
+      <a href="#about" onclick="toggleMenu()" class="mobile-menu-item"><span class="menu-icon"><i class="fa-solid fa-seedling" aria-hidden="true"></i></span><span>আমাদের গল্প</span><i class="fa-solid fa-chevron-right ml-auto text-stone-400 text-xs" aria-hidden="true"></i></a>
+      <a href="#reviews" onclick="toggleMenu()" class="mobile-menu-item"><span class="menu-icon"><i class="fa-solid fa-star" aria-hidden="true"></i></span><span>রিভিউ</span><i class="fa-solid fa-chevron-right ml-auto text-stone-400 text-xs" aria-hidden="true"></i></a>
+      <a href="#upcoming" onclick="toggleMenu()" class="mobile-menu-item"><span class="menu-icon"><i class="fa-solid fa-fire" aria-hidden="true"></i></span><span>আপকামিং</span><i class="fa-solid fa-chevron-right ml-auto text-stone-400 text-xs" aria-hidden="true"></i></a>
+      <a href="#contact" onclick="toggleMenu()" class="mobile-menu-item"><span class="menu-icon"><i class="fa-solid fa-headset" aria-hidden="true"></i></span><span>যোগাযোগ</span><i class="fa-solid fa-chevron-right ml-auto text-stone-400 text-xs" aria-hidden="true"></i></a>
+      <div class="divider my-3" aria-hidden="true"></div>
+      <p class="px-3 text-[10.5px] uppercase tracking-[2px] text-olive-600 font-bold mb-2 mt-2">দ্রুত অ্যাকশন</p>
+      <button onclick="toggleMenu();openDrawer('wishlistDrawer')" class="mobile-menu-item w-full text-left">
+        <span class="menu-icon"><i class="fa-solid fa-heart" aria-hidden="true"></i></span><span>উইশলিস্ট</span>
+        <span id="mobileWishCount" class="ml-auto text-[11px] bg-rose-500 text-white px-2 py-0.5 rounded-full font-bold">0</span>
+      </button>
+      <button onclick="toggleMenu();openDrawer('cartDrawer')" class="mobile-menu-item w-full text-left">
+        <span class="menu-icon"><i class="fa-solid fa-shopping-bag" aria-hidden="true"></i></span><span>কার্ট</span>
+        <span id="mobileCartCount" class="ml-auto text-[11px] bg-earth text-white px-2 py-0.5 rounded-full font-bold">0</span>
+      </button>
+    </nav>
+    <div class="px-4 py-4 border-t border-cream-200 bg-cream-100/60 shrink-0">
+      <a href="tel:+8801971172307" class="flex items-center gap-2.5 text-[13px] font-semibold text-forest-800 mb-2"><span class="w-8 h-8 rounded-lg bg-olive-100 flex items-center justify-center"><i class="fa-solid fa-phone text-olive-700 text-[12px]" aria-hidden="true"></i></span>+8801971-172307</a>
+      <a href="mailto:hello@shopnerponno.com" class="flex items-center gap-2.5 text-[13px] font-semibold text-forest-800"><span class="w-8 h-8 rounded-lg bg-olive-100 flex items-center justify-center"><i class="fa-solid fa-envelope text-olive-700 text-[12px]" aria-hidden="true"></i></span>hello@shopnerponno.com</a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- HERO -->
+<section id="home" class="relative overflow-hidden" aria-label="হিরো">
+  <div id="heroSlides" class="relative"></div>
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-2 z-20" id="heroDots" role="tablist" aria-label="হিরো স্লাইড"></div>
+  <button onclick="heroPrev()" class="absolute top-1/2 left-3 lg:left-8 z-20 -translate-y-1/2 w-11 h-11 rounded-full bg-white/15 hover:bg-white/30 backdrop-blur border border-white/30 text-white flex items-center justify-center transition" aria-label="আগের স্লাইড"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+  <button onclick="heroNext()" class="absolute top-1/2 right-3 lg:right-8 z-20 -translate-y-1/2 w-11 h-11 rounded-full bg-white/15 hover:bg-white/30 backdrop-blur border border-white/30 text-white flex items-center justify-center transition" aria-label="পরের স্লাইড"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+</section>
+
+<!-- TRUST -->
+<section class="max-w-7xl mx-auto px-4 lg:px-6 -mt-8 relative z-30">
+  <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+    <div class="bg-white rounded-2xl shadow-card p-3.5 sm:p-4 flex gap-3 items-center reveal border border-cream-200/60">
+      <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-olive-100 text-olive-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-truck-fast text-lg" aria-hidden="true"></i></div>
+      <div class="min-w-0"><b class="text-[13px] sm:text-[14px] block">ফাস্ট ডেলিভারি</b><p class="text-[11px] sm:text-[12px] text-stone-500 leading-tight mt-0.5 truncate">ঢাকায় ২৪ ঘণ্টায়</p></div>
+    </div>
+    <div class="bg-white rounded-2xl shadow-card p-3.5 sm:p-4 flex gap-3 items-center reveal border border-cream-200/60">
+      <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-olive-100 text-olive-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-leaf text-lg" aria-hidden="true"></i></div>
+      <div class="min-w-0"><b class="text-[13px] sm:text-[14px] block">১০০% অর্গানিক</b><p class="text-[11px] sm:text-[12px] text-stone-500 leading-tight mt-0.5 truncate">সরাসরি খামার থেকে</p></div>
+    </div>
+    <div class="bg-white rounded-2xl shadow-card p-3.5 sm:p-4 flex gap-3 items-center reveal border border-cream-200/60">
+      <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-olive-100 text-olive-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-money-bill-wave text-lg" aria-hidden="true"></i></div>
+      <div class="min-w-0"><b class="text-[13px] sm:text-[14px] block">ক্যাশ অন ডেলিভারি</b><p class="text-[11px] sm:text-[12px] text-stone-500 leading-tight mt-0.5 truncate">আগে দেখে তারপর টাকা</p></div>
+    </div>
+    <div class="bg-white rounded-2xl shadow-card p-3.5 sm:p-4 flex gap-3 items-center reveal border border-cream-200/60">
+      <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-earth/15 text-earth flex items-center justify-center shrink-0"><i class="fa-solid fa-shield-halved text-lg" aria-hidden="true"></i></div>
+      <div class="min-w-0"><b class="text-[13px] sm:text-[14px] block">টাকা ফেরত গ্যারান্টি</b><p class="text-[11px] sm:text-[12px] text-stone-500 leading-tight mt-0.5 truncate">ভেজাল প্রমাণে ১০০%</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROMO BANNER (occasional) -->
+<section id="promoBannerSection" class="max-w-7xl mx-auto px-4 lg:px-6 mt-8 hidden">
+  <div class="bg-gradient-to-r from-earth via-earth/90 to-forest-800 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-3 relative overflow-hidden">
+    <div class="absolute -right-10 -top-10 w-40 h-40 bg-white/10 rounded-full" aria-hidden="true"></div>
+    <div class="flex items-center gap-3 relative">
+      <div class="w-11 h-11 rounded-xl bg-white/20 backdrop-blur flex items-center justify-center shrink-0">
+        <i class="fa-solid fa-tag text-white text-lg" aria-hidden="true"></i>
+      </div>
+      <div>
+        <p class="text-white font-bold text-[14.5px] sm:text-base" id="promoBannerTitle">স্পেশাল অফার চলছে!</p>
+        <p class="text-white/85 text-[11.5px] sm:text-[12.5px] mt-0.5" id="promoBannerSub">কার্টে কোডটি ব্যবহার করুন</p>
+      </div>
+    </div>
+    <button onclick="openDrawer('cartDrawer')" class="btn bg-white hover:bg-cream-100 text-earth font-bold !py-2.5 !px-5 text-[13px] w-full sm:w-auto">
+      <i class="fa-solid fa-arrow-right" aria-hidden="true"></i> এখনই ব্যবহার করুন
+    </button>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="max-w-7xl mx-auto px-4 lg:px-6 mt-12">
+  <div class="mb-5">
+    <p class="text-olive-600 font-bold tracking-[3px] text-[11px] uppercase">Browse by category</p>
+    <h2 class="text-2xl md:text-[28px] font-display font-bold text-forest-800 mt-1">ক্যাটাগরি অনুযায়ী কিনুন</h2>
+  </div>
+  <div class="flex gap-2.5 overflow-x-auto no-scrollbar pb-2 -mx-4 px-4 lg:mx-0 lg:px-0" id="cats" role="tablist">
+    <button onclick="setCat('all',this)" class="cat-btn active px-5 py-2.5 rounded-full whitespace-nowrap font-semibold text-[13.5px] flex items-center gap-2" role="tab" aria-selected="true"><i class="fa-solid fa-border-all" aria-hidden="true"></i> সবগুলো</button>
+    <button onclick="setCat('মধু',this)" class="cat-btn px-5 py-2.5 rounded-full whitespace-nowrap font-semibold text-[13.5px] flex items-center gap-2" role="tab"><i class="fa-solid fa-droplet" aria-hidden="true"></i> মধু</button>
+    <button onclick="setCat('ঘি',this)" class="cat-btn px-5 py-2.5 rounded-full whitespace-nowrap font-semibold text-[13.5px] flex items-center gap-2" role="tab"><i class="fa-solid fa-bottle-droplet" aria-hidden="true"></i> ঘি ও তেল</button>
+    <button onclick="setCat('চাল',this)" class="cat-btn px-5 py-2.5 rounded-full whitespace-nowrap font-semibold text-[13.5px] flex items-center gap-2" role="tab"><i class="fa-solid fa-wheat-awn" aria-hidden="true"></i> চাল</button>
+    <button onclick="setCat('মসলা',this)" class="cat-btn px-5 py-2.5 rounded-full whitespace-nowrap font-semibold text-[13.5px] flex items-center gap-2" role="tab"><i class="fa-solid fa-pepper-hot" aria-hidden="true"></i> মসলা</button>
+    <button onclick="setCat('ড্রাই',this)" class="cat-btn px-5 py-2.5 rounded-full whitespace-nowrap font-semibold text-[13.5px] flex items-center gap-2" role="tab"><i class="fa-solid fa-seedling" aria-hidden="true"></i> ড্রাই ফ্রুটস</button>
+    <button onclick="setCat('ফ্রেশ',this)" class="cat-btn px-5 py-2.5 rounded-full whitespace-nowrap font-semibold text-[13.5px] flex items-center gap-2" role="tab"><i class="fa-solid fa-carrot" aria-hidden="true"></i> ফ্রেশ</button>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="max-w-7xl mx-auto px-4 lg:px-6 py-10">
+  <div class="flex flex-wrap justify-between items-end mb-7 gap-4">
+    <div>
+      <p class="text-olive-600 font-bold tracking-[3px] text-[11px] uppercase">Farm Fresh Collection</p>
+      <h2 class="text-3xl md:text-[34px] font-display font-bold text-forest-800 mt-1.5">বেস্ট সেলার প্রোডাক্ট</h2>
+    </div>
+    <div class="flex items-center gap-3 text-sm">
+      <span class="flex items-center gap-1.5 text-stone-600"><span class="star text-base">★</span><b class="text-forest-800">৪.৯</b> রেটিং</span>
+      <span class="w-px h-4 bg-cream-200"></span>
+      <span class="text-stone-600"><b class="text-forest-800">২,৪০০+</b> খুশি কাস্টমার</span>
+    </div>
+  </div>
+  <div id="productGrid" class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-5"></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="relative py-20 md:py-28 my-6 overflow-hidden">
+  <div class="absolute inset-0 bg-forest-900"></div>
+  <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=1600&q=80" class="absolute inset-0 w-full h-full object-cover opacity-35" alt="" loading="lazy" aria-hidden="true">
+  <div class="absolute inset-0 bg-gradient-to-r from-forest-950/92 via-forest-950/60 to-forest-950/20"></div>
+  <div class="relative max-w-7xl mx-auto px-4 lg:px-6 grid md:grid-cols-2 gap-12 items-center text-white">
+    <div class="reveal">
+      <span class="inline-flex items-center gap-2 bg-olive-500/20 border border-olive-400/40 text-cream-200 text-xs font-bold px-3.5 py-1.5 rounded-full"><span class="w-1.5 h-1.5 bg-olive-400 rounded-full"></span> OUR STORY</span>
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-display font-bold leading-[1.15] mt-5">খামার থেকে সরাসরি<br><span class="text-olive-400">আপনার টেবিলে</span></h2>
+      <p class="mt-5 text-white/80 leading-relaxed max-w-lg">আমরা খুলনা, যশোর আর সাতক্ষীরার ৪৫+ কৃষকের সাথে সরাসরি কাজ করি। কোনো মধ্যস্বত্বভোগী নেই, কোনো ভেজাল নেই। প্রতিটি প্রোডাক্ট ল্যাব টেস্ট করা।</p>
+      <div class="grid grid-cols-3 gap-2.5 sm:gap-3 mt-8 max-w-md">
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-3 sm:p-4 border border-white/10 text-center"><b class="text-xl sm:text-2xl md:text-3xl font-display block">45+</b><p class="text-[10.5px] sm:text-[11px] text-white/70 mt-1">কৃষক পার্টনার</p></div>
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-3 sm:p-4 border border-white/10 text-center"><b class="text-xl sm:text-2xl md:text-3xl font-display block">2400+</b><p class="text-[10.5px] sm:text-[11px] text-white/70 mt-1">হ্যাপি কাস্টমার</p></div>
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-3 sm:p-4 border border-white/10 text-center"><b class="text-xl sm:text-2xl md:text-3xl font-display block">64</b><p class="text-[10.5px] sm:text-[11px] text-white/70 mt-1">জেলায় ডেলিভারি</p></div>
+      </div>
+      <div class="flex flex-wrap gap-3 mt-8">
+        <a href="#products" class="btn btn-accent">প্রোডাক্ট দেখুন <i class="fa-solid fa-arrow-right text-xs"></i></a>
+        <a href="#contact" class="btn bg-white/10 hover:bg-white/20 text-white border border-white/25 px-6 py-3 backdrop-blur">যোগাযোগ</a>
+      </div>
+    </div>
+    <div class="reveal relative">
+      <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?w=900&q=80" class="rounded-[24px] sm:rounded-[28px] shadow-2xl border border-white/10 w-full" alt="খামারে তাজা সবজি" loading="lazy">
+      <div class="absolute -bottom-4 -left-3 sm:-bottom-5 sm:-left-4 bg-ivory text-forest-800 rounded-2xl shadow-lift p-3 sm:p-4 flex items-center gap-2.5 sm:gap-3 max-w-[220px] sm:max-w-[240px] float">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-olive-100 text-olive-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-certificate text-lg"></i></div>
+        <div><b class="text-[13px] sm:text-sm block leading-tight">ল্যাব টেস্টেড</b><p class="text-[10.5px] sm:text-[11px] text-stone-500">প্রতিটি ব্যাচ</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- UPCOMING -->
+<section id="upcoming" class="max-w-7xl mx-auto px-4 lg:px-6 py-10">
+  <div class="flex items-center justify-between mb-6">
+    <h2 class="text-2xl md:text-3xl font-display font-bold text-forest-800 flex items-center gap-3">
+      <span class="w-9 h-9 rounded-xl bg-earth/15 text-earth flex items-center justify-center text-lg"><i class="fa-solid fa-fire"></i></span>
+      আপকামিং প্রোডাক্ট
+    </h2>
+    <span class="text-[11px] font-bold bg-earth/15 text-earth px-3 py-1.5 rounded-full">শীঘ্রই আসছে</span>
+  </div>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4" id="upcomingGrid"></div>
+</section>
+
+<!-- REVIEWS SLIDER -->
+<section id="reviews" class="max-w-7xl mx-auto px-4 lg:px-6 py-14">
+  <div class="text-center mb-10">
+    <p class="text-olive-600 font-bold tracking-[3px] text-[11px] uppercase">Customer Love</p>
+    <h2 class="text-3xl md:text-[34px] font-display font-bold text-forest-800 mt-1.5">কাস্টমাররা কি বলছে?</h2>
+    <p class="text-stone-500 mt-2 text-sm">৪.৯/৫ • ১,২০০+ ভেরিফাইড রিভিউ</p>
+  </div>
+  <div class="relative overflow-hidden max-w-4xl mx-auto">
+    <div id="reviewTrack" class="flex" style="transition:transform .6s cubic-bezier(.4,0,.2,1)"></div>
+    <div class="flex justify-center gap-3 mt-8">
+      <button onclick="reviewPrev()" class="w-11 h-11 bg-white shadow-soft border border-cream-200 hover:bg-cream-100 rounded-full transition flex items-center justify-center" aria-label="আগের"><i class="fa-solid fa-arrow-left text-forest-800"></i></button>
+      <button onclick="reviewNext()" class="w-11 h-11 bg-forest-800 hover:bg-forest-900 text-white shadow-soft rounded-full transition flex items-center justify-center" aria-label="পরের"><i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- GLOBAL COMMENT -->
+<section class="max-w-3xl mx-auto px-4 lg:px-6 pb-14">
+  <div class="bg-white rounded-3xl shadow-card p-6 md:p-8 border border-cream-200/60">
+    <h3 class="font-display font-bold text-xl mb-1 flex items-center gap-2"><i class="fa-regular fa-comments text-olive-600"></i> আপনার মতামত দিন</h3>
+    <p class="text-stone-500 text-sm mb-5">আপনার রিভিউ আমাদের আরো ভালো করতে সাহায্য করে</p>
+    <div class="mb-3">
+      <label for="cName" class="sr-only">নাম</label>
+      <input id="cName" placeholder="আপনার নাম" class="field" autocomplete="name">
+      <p id="cNameErr" class="field-msg">নাম লিখুন</p>
+    </div>
+    <div>
+      <label for="cText" class="sr-only">মন্তব্য</label>
+      <textarea id="cText" placeholder="আপনার মতামত..." rows="3" class="field" autocomplete="off"></textarea>
+      <p id="cTextErr" class="field-msg">মন্তব্য লিখুন</p>
+    </div>
+    <button onclick="addGlobalComment()" class="btn btn-primary mt-4 text-[14px]"><i class="fa-solid fa-paper-plane text-xs"></i> কমেন্ট পোস্ট করুন</button>
+    <div id="commentList" class="mt-6 space-y-3"></div>
+  </div>
+</section>
+
+<!-- PAYMENT METHODS -->
+<section class="bg-gradient-to-b from-forest-900 to-forest-950 pt-16">
+  <div class="max-w-7xl mx-auto px-4 lg:px-6 pb-14">
+    <div class="bg-ivory rounded-3xl shadow-card p-6 md:p-8 border border-cream-200/60">
+      <h3 class="font-display font-bold text-xl mb-5 flex items-center gap-2 text-forest-800"><i class="fa-solid fa-credit-card text-olive-600"></i> পেমেন্ট অপশন</h3>
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 text-center">
+        <div class="border border-cream-200 rounded-2xl py-5 hover:border-olive-400 hover:shadow-soft hover:-translate-y-0.5 transition cursor-pointer bg-white"><i class="fa-solid fa-money-bill-wave text-2xl text-forest-700"></i><p class="text-[12px] mt-2 font-semibold">ক্যাশ অন ডেলিভারি</p></div>
+        <div class="border border-cream-200 rounded-2xl py-5 hover:border-pink-400 hover:shadow-soft hover:-translate-y-0.5 transition cursor-pointer bg-white"><p class="text-pink-600 text-lg font-extrabold font-display">bKash</p><p class="text-[11px] text-stone-500 mt-0.5">+8801971-172307</p></div>
+        <div class="border border-cream-200 rounded-2xl py-5 hover:border-orange-400 hover:shadow-soft hover:-translate-y-0.5 transition cursor-pointer bg-white"><p class="text-orange-500 text-lg font-extrabold font-display">Nagad</p><p class="text-[11px] text-stone-500 mt-0.5">+8801971-172307</p></div>
+        <div class="border border-cream-200 rounded-2xl py-5 hover:border-purple-400 hover:shadow-soft hover:-translate-y-0.5 transition cursor-pointer bg-white"><p class="text-[#e2136e] text-lg font-extrabold font-display">Rocket</p><p class="text-[11px] text-stone-500 mt-0.5">+8801971-172307</p></div>
+        <div class="border border-cream-200 rounded-2xl py-5 hover:border-blue-400 hover:shadow-soft hover:-translate-y-0.5 transition cursor-pointer bg-white"><p class="text-blue-600 text-lg font-extrabold font-display">Upay</p><p class="text-[11px] text-stone-500 mt-0.5">+8801971-172307</p></div>
+        <div class="border border-cream-200 rounded-2xl py-5 hover:border-stone-400 hover:shadow-soft hover:-translate-y-0.5 transition cursor-pointer bg-white"><i class="fa-solid fa-building-columns text-2xl text-stone-700"></i><p class="text-[12px] mt-2 font-semibold">ব্যাংক ট্রান্সফার</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer id="contact" class="bg-forest-950 text-cream-100 pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-4 lg:px-6">
+    <div class="bg-gradient-to-r from-olive-600 to-forest-800 rounded-3xl p-6 md:p-10 mb-14 flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden">
+      <div class="absolute -right-10 -top-10 w-48 h-48 bg-white/5 rounded-full"></div>
+      <div class="text-center md:text-left relative">
+        <h3 class="text-2xl md:text-3xl font-display font-bold">নতুন অফার সবার আগে পান</h3>
+        <p class="text-cream-200/80 mt-1.5 text-sm">সাবস্ক্রাইব করে বিশেষ ছাড় ও আপকামিং প্রোডাক্টের খবর পান</p>
+      </div>
+      <div class="flex flex-col sm:flex-row w-full md:w-auto gap-2 max-w-md relative">
+        <label for="newsletterEmail" class="sr-only">ইমেইল</label>
+        <input id="newsletterEmail" type="email" placeholder="আপনার ইমেইল" class="flex-1 bg-white/10 border border-white/25 rounded-full px-5 py-3 text-white placeholder:text-white/50 outline-none focus:border-cream-200 focus:bg-white/15 text-sm" autocomplete="email">
+        <button onclick="subscribeNewsletter(this)" class="btn btn-accent whitespace-nowrap">সাবস্ক্রাইব</button>
+      </div>
+      <p id="newsletterMsg" class="text-[12px] text-center md:text-left mt-1 hidden w-full"></p>
+    </div>
+    <div class="grid md:grid-cols-4 gap-10">
+      <div>
+        <a href="#home" class="flex items-center justify-center md:justify-start w-full md:w-auto">
+          <img
+            src="https://cdn.jsdelivr.net/gh/aminur019/masum@main/img/logo.png"
+            class="w-[110px] h-auto"
+            alt="Shopner Ponno"
+            crossorigin="anonymous"
+            loading="lazy">
+        </a>
+        <p class="text-cream-200/70 text-sm mt-4 max-w-md leading-relaxed">খুলনা, বাংলাদেশ • সকাল ৯টা - রাত ১০টা<br>খামার থেকে সরাসরি আপনার টেবিলে — ১০০% অর্গানিক, ল্যাব টেস্টেড, ভেজাল প্রমাণে টাকা ফেরত।</p>
+      </div>
+      <div>
+        <b class="text-cream-100 text-sm font-display">দ্রুত লিংক</b>
+        <ul class="text-cream-200/70 text-sm mt-3 space-y-2">
+          <li><a href="#home" class="hover:text-cream-100 transition">হোম</a></li>
+          <li><a href="#products" class="hover:text-cream-100 transition">প্রোডাক্ট</a></li>
+          <li><a href="#about" class="hover:text-cream-100 transition">আমাদের গল্প</a></li>
+          <li><a href="#reviews" class="hover:text-cream-100 transition">রিভিউ</a></li>
+          <li><a href="#" onclick="showToast('আপনার অর্ডার ট্র্যাক লিংক WhatsApp-এ পাবেন', 'info'); return false;" class="hover:text-cream-100 transition">ট্র্যাক অর্ডার</a></li>
+        </ul>
+      </div>
+      <div>
+        <b class="text-cream-100 text-sm font-display">সাপোর্ট</b>
+        <ul class="text-cream-200/70 text-sm mt-3 space-y-2">
+          <li><a href="#" onclick="showToast('রিটার্ন পলিসি — ৭ দিনের মধ্যে', 'info'); return false;" class="hover:text-cream-100 transition">রিটার্ন পলিসি</a></li>
+          <li><a href="#" onclick="showToast('প্রাইভেসি পলিসি', 'info'); return false;" class="hover:text-cream-100 transition">প্রাইভেসি পলিসি</a></li>
+          <li><a href="#" onclick="showToast('শিপিং ইনফো', 'info'); return false;" class="hover:text-cream-100 transition">শিপিং ইনফো</a></li>
+          <li><a href="#" onclick="showToast('FAQ', 'info'); return false;" class="hover:text-cream-100 transition">FAQ</a></li>
+          <li><a href="#contact" class="hover:text-cream-100 transition">যোগাযোগ</a></li>
+        </ul>
+      </div>
+      <div>
+        <b class="text-cream-100 text-sm font-display">যোগাযোগ</b>
+        <div class="mt-3 flex flex-col gap-2.5 text-sm text-cream-200/80">
+          <a href="tel:+8801971172307" class="flex items-center gap-2 hover:text-cream-100 transition"><i class="fa-solid fa-phone text-olive-400 w-4"></i> +8801971-172307</a>
+          <a href="mailto:hello@shopnerponno.com" class="flex items-center gap-2 hover:text-cream-100 transition"><i class="fa-solid fa-envelope text-olive-400 w-4"></i> hello@shopnerponno.com</a>
+        </div>
+        <div class="flex gap-2 mt-4">
+          <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-full bg-white/10 hover:bg-olive-600 flex items-center justify-center transition"><i class="fa-brands fa-facebook-f text-cream-100"></i></a>
+          <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/10 hover:bg-pink-600 flex items-center justify-center transition"><i class="fa-brands fa-instagram text-cream-100"></i></a>
+          <a href="#" aria-label="YouTube" class="w-9 h-9 rounded-full bg-white/10 hover:bg-red-600 flex items-center justify-center transition"><i class="fa-brands fa-youtube text-cream-100"></i></a>
+          <a href="#" onclick="event.preventDefault();openWhatsApp()" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-white/10 hover:bg-green-600 flex items-center justify-center transition"><i class="fa-brands fa-whatsapp text-cream-100"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="divider my-8 opacity-20"></div>
+    <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-cream-200/50">
+      <p>© 2026 Shopner Ponno. All Rights Reserved.</p>
+      <p>Made with <i class="fa-solid fa-heart text-rose-400 text-[10px]"></i> in Bangladesh</p>
+    </div>
+  </div>
+</footer>
+
+<!-- PRODUCT MODAL -->
+<div id="productModal" class="fixed inset-0 z-[80] hidden items-center justify-center p-0 md:p-6 bg-forest-950/70 backdrop-blur-sm" role="dialog" aria-modal="true">
+  <div class="modal-inner bg-white rounded-none md:rounded-3xl w-full max-w-5xl max-h-[100dvh] md:max-h-[92vh] overflow-hidden relative shadow-2xl flex flex-col">
+    <button onclick="closeModal()" class="absolute top-3 right-3 z-20 w-10 h-10 bg-white/95 shadow-soft rounded-full border border-cream-200 hover:bg-cream-100 transition flex items-center justify-center" aria-label="বন্ধ"><i class="fa-solid fa-xmark"></i></button>
+    <div class="modal-scroll flex-1 overflow-y-auto"><div id="modalContent"></div></div>
+    <div id="modalStickyBar" class="md:hidden bg-white border-t border-cream-200 p-3 flex gap-2 shadow-[0_-4px_20px_-8px_rgba(0,0,0,0.12)] safe-bottom"></div>
+  </div>
+</div>
+
+<!-- CART DRAWER -->
+<div id="cartDrawer" class="fixed inset-0 z-[90] hidden" role="dialog" aria-modal="true">
+  <div class="absolute inset-0 bg-forest-950/50 backdrop-blur-sm" onclick="closeDrawer('cartDrawer')"></div>
+  <div class="absolute right-0 top-0 h-full w-full max-w-[440px] bg-white drawer overflow-y-auto">
+    <div class="sticky top-0 bg-white/95 backdrop-blur px-5 py-4 border-b border-cream-200 flex justify-between items-center z-10">
+      <h3 class="font-display font-bold text-lg flex items-center gap-2 text-forest-800"><i class="fa-solid fa-bag-shopping text-olive-600"></i> আপনার কার্ট</h3>
+      <button onclick="closeDrawer('cartDrawer')" class="w-9 h-9 rounded-full hover:bg-cream-100 flex items-center justify-center" aria-label="বন্ধ"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="p-5">
+      <div id="shipBar" class="mb-4 hidden">
+        <div class="flex justify-between text-xs mb-1.5 font-semibold"><span id="shipMsg" class="text-stone-600"></span><span id="shipAmt" class="text-olive-700"></span></div>
+        <div class="ship-progress"><div id="shipFill" style="width:0%"></div></div>
+      </div>
+      <div id="cartItems" class="space-y-3"></div>
+      <div id="cartForm" class="mt-5 border-t border-cream-200 pt-5 space-y-3">
+        <div class="flex justify-between font-display font-bold text-lg text-forest-800"><span>সাবটোটাল</span><span id="cartTotal">৳০</span></div>
+        <p class="text-[11.5px] text-stone-500 leading-snug bg-cream-100 rounded-lg p-2.5">
+          <i class="fa-solid fa-info-circle text-olive-600"></i>
+          ঢাকায় ৳৬০, ঢাকার বাইরে ৳১২০ • ৳১০০০+ অর্ডারে ফ্রি
+        </p>
+
+        <div>
+          <label for="deliveryZone" class="text-xs font-semibold text-forest-800 mb-1 block">ডেলিভারি জোন</label>
+          <select id="deliveryZone" onchange="updateCart()" class="field">
+            <option value="inside">ঢাকার ভিতরে (৳৬০)</option>
+            <option value="outside">ঢাকার বাইরে (৳১২০)</option>
+          </select>
+        </div>
+
+        <div id="promoSection" class="hidden">
+          <label for="promoInput" class="text-xs font-semibold text-forest-800 mb-1 flex items-center gap-1.5">
+            <i class="fa-solid fa-tag text-earth"></i> প্রোমো কোড
+          </label>
+          <div id="promoAppliedBox" class="hidden mb-2 flex items-center justify-between rounded-xl p-2.5 border-2 border-green-300 bg-green-50">
+            <div class="flex items-center gap-2 min-w-0">
+              <i class="fa-solid fa-circle-check text-green-600 text-sm shrink-0"></i>
+              <div class="min-w-0">
+                <p class="font-bold text-green-800 text-[12px] truncate" id="promoAppliedCode">—</p>
+                <p class="text-[10.5px] text-green-700" id="promoAppliedLabel">—</p>
+              </div>
+            </div>
+            <button onclick="removePromo()" class="text-green-700 hover:text-green-900 text-[11px] font-bold underline ml-2 shrink-0">সরান</button>
+          </div>
+          <div id="promoInputWrap" class="flex gap-2">
+            <input id="promoInput" placeholder="কোড লিখুন" class="field !text-[13px] flex-1 uppercase" autocomplete="off" maxlength="20" onkeydown="if(event.key==='Enter'){event.preventDefault();applyPromo();}">
+            <button onclick="applyPromo()" class="btn btn-primary !px-4 !py-2 !min-h-[42px] text-[12.5px] whitespace-nowrap">Apply</button>
+          </div>
+          <p id="promoMsg" class="field-msg"></p>
+          <div id="promoChipsWrap" class="mt-1.5 flex flex-wrap gap-1 hidden">
+            <span class="text-[10px] text-stone-500">ট্রাই করুন:</span>
+            <span id="promoChips" class="contents"></span>
+          </div>
+        </div>
+
+        <div class="bg-cream-100/60 rounded-xl p-3 space-y-1.5 text-[12.5px] border border-cream-200/60">
+          <div class="flex justify-between"><span class="text-stone-600">সাবটোটাল</span><span id="sumSubtotal" class="font-semibold">৳০</span></div>
+          <div id="sumDiscountRow" class="hidden flex justify-between text-green-700"><span>প্রোমো ছাড়</span><span id="sumDiscount" class="font-semibold">-৳০</span></div>
+          <div class="flex justify-between"><span class="text-stone-600">ডেলিভারি</span><span id="sumDelivery" class="font-semibold">৳০</span></div>
+          <div class="border-t border-cream-300 pt-1.5 flex justify-between font-display font-bold text-[14.5px] text-forest-800"><span>সর্বমোট</span><span id="sumTotal">৳০</span></div>
+        </div>
+
+        <div>
+          <label for="payMethod" class="text-xs font-semibold text-forest-800 mb-1 block">পেমেন্ট মেথড</label>
+          <select id="payMethod" onchange="renderPaymentPanel()" class="field">
+            <option value="ক্যাশ অন ডেলিভারি (COD)">ক্যাশ অন ডেলিভারি (COD)</option>
+            <option value="bKash">bKash</option>
+            <option value="Nagad">Nagad</option>
+            <option value="Rocket">Rocket</option>
+            <option value="Upay">Upay</option>
+            <option value="ব্যাংক ট্রান্সফার">ব্যাংক ট্রান্সফার</option>
+          </select>
+        </div>
+        <div id="mobilePayPanel" class="hidden"><div id="mobilePayInner"></div></div>
+        <div>
+          <label for="custName" class="text-xs font-semibold text-forest-800 mb-1 block">আপনার নাম *</label>
+          <input id="custName" placeholder="পূর্ণ নাম" class="field" autocomplete="name">
+          <p id="custNameErr" class="field-msg">পুরো নাম লিখুন (কমপক্ষে ২ অক্ষর)</p>
+        </div>
+        <div>
+          <label for="custPhone" class="text-xs font-semibold text-forest-800 mb-1 block">ফোন নম্বর *</label>
+          <input id="custPhone" placeholder="01XXXXXXXXX" class="field" autocomplete="tel" inputmode="tel">
+          <p id="custPhoneErr" class="field-msg">সঠিক ১১ ডিজিটের ফোন নম্বর দিন</p>
+        </div>
+        <div>
+          <label for="custAddress" class="text-xs font-semibold text-forest-800 mb-1 block">ঠিকানা *</label>
+          <input id="custAddress" placeholder="বাসা/রোড, থানা, জেলা" class="field" autocomplete="street-address">
+          <p id="custAddressErr" class="field-msg">সম্পূর্ণ ঠিকানা লিখুন</p>
+        </div>
+        <button id="checkoutBtn" onclick="checkout()" class="btn btn-primary w-full !py-3.5 text-[15px] mt-2"><i class="fa-solid fa-eye text-xs"></i> অর্ডার প্রিভিউ দেখুন</button>
+        <button onclick="orderViaWhatsApp()" class="btn w-full !py-3.5 text-[15px] bg-[#25D366] hover:bg-[#1faa52] text-white"><i class="fa-brands fa-whatsapp"></i> WhatsApp এ অর্ডার করুন</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- WISHLIST DRAWER -->
+<div id="wishlistDrawer" class="fixed inset-0 z-[90] hidden" role="dialog" aria-modal="true">
+  <div class="absolute inset-0 bg-forest-950/50 backdrop-blur-sm" onclick="closeDrawer('wishlistDrawer')"></div>
+  <div class="absolute right-0 top-0 h-full w-full max-w-[440px] bg-white drawer overflow-y-auto">
+    <div class="sticky top-0 bg-white/95 backdrop-blur px-5 py-4 border-b border-cream-200 flex justify-between items-center z-10">
+      <h3 class="font-display font-bold text-lg flex items-center gap-2 text-forest-800"><i class="fa-solid fa-heart text-rose-500"></i> উইশলিস্ট <span id="wishCountInline" class="text-sm text-stone-400 font-normal">(0)</span></h3>
+      <button onclick="closeDrawer('wishlistDrawer')" class="w-9 h-9 rounded-full hover:bg-cream-100 flex items-center justify-center" aria-label="বন্ধ"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="p-5">
+      <div id="wishActions" class="hidden mb-4 grid grid-cols-2 gap-2">
+        <button onclick="addAllWishToCart()" class="btn btn-primary !py-2.5 text-[13px]"><i class="fa-solid fa-bag-shopping text-[11px]"></i> সব কার্টে নিন</button>
+        <button onclick="clearWishlist()" class="btn btn-ghost !py-2.5 !px-3 text-[13px]"><i class="fa-solid fa-trash text-[11px]"></i> সব রিমুভ</button>
+      </div>
+      <div id="wishItems" class="space-y-3"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ORDER PREVIEW MODAL -->
+<div id="previewModal" class="fixed inset-0 z-[95] hidden items-center justify-center p-0 md:p-6 bg-forest-950/70 backdrop-blur-sm" role="dialog" aria-modal="true">
+  <div class="preview-inner bg-white rounded-none md:rounded-3xl w-full max-w-2xl max-h-[100dvh] md:max-h-[92vh] overflow-hidden shadow-2xl flex flex-col">
+    <div class="bg-gradient-to-r from-forest-800 to-forest-700 text-white px-5 md:px-6 py-4 flex justify-between items-center shrink-0 relative overflow-hidden">
+      <div class="absolute -right-10 -top-10 w-40 h-40 bg-white/5 rounded-full"></div>
+      <div class="flex items-center gap-3 relative">
+        <img
+          id="previewLogoImg"
+          src="https://cdn.jsdelivr.net/gh/aminur019/masum@main/img/logo.png"
+          alt="Shopner Ponno"
+          crossorigin="anonymous"
+          class="w-10 h-10 rounded-xl shadow-lg object-contain bg-white">
+        <div>
+          <div class="flex items-center gap-2"><span class="font-display font-extrabold text-[15px]">Shopner <span class="text-cream-200">Ponno</span></span><span class="text-[9px] bg-white/15 px-2 py-0.5 rounded-full tracking-wider font-bold">PREVIEW</span></div>
+          <p class="text-[10.5px] text-white/70 mt-0.5">অর্ডার কনফার্ম করার আগে দেখে নিন</p>
+        </div>
+      </div>
+      <button onclick="closePreview(true)" class="relative w-10 h-10 rounded-full bg-white/20 hover:bg-white/30 flex items-center justify-center transition" aria-label="বন্ধ"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="flex-1 overflow-y-auto p-5 md:p-6" id="previewBody"></div>
+    <div class="border-t border-cream-200 p-4 flex flex-col sm:flex-row gap-2 bg-white shrink-0" id="previewFooterBar">
+      <button onclick="closePreview(true)" class="flex-1 btn btn-ghost !py-3 text-[13.5px]"><i class="fa-solid fa-pen text-xs"></i> এডিট</button>
+      <button id="confirmOrderBtn" onclick="confirmOrder('pdf')" class="flex-1 btn btn-primary !py-3 text-[13.5px]"><i class="fa-solid fa-file-pdf text-xs"></i> PDF ও কনফার্ম</button>
+      <button id="confirmWaBtn" onclick="confirmOrder('wa')" class="flex-1 btn bg-[#25D366] hover:bg-[#1faa52] text-white !py-3 text-[13.5px]"><i class="fa-brands fa-whatsapp"></i> শুধু WhatsApp</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div id="toast" class="fixed bottom-6 left-1/2 bg-forest-900 text-white px-5 py-3 rounded-full z-[100] hidden shadow-2xl text-sm font-semibold flex items-center gap-2" role="status" aria-live="polite"></div>
+
+<button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" class="fixed bottom-6 right-6 w-12 h-12 bg-forest-800 hover:bg-forest-900 text-white rounded-full shadow-lift flex items-center justify-center opacity-0 pointer-events-none translate-y-4 z-40 transition safe-bottom" aria-label="উপরে যান"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- INVOICE TEMPLATE -->
+<div id="invoiceTemplateWrap" aria-hidden="true">
+  <div id="invoiceTemplate">
+    <!-- 💧 WATERMARK LAYER -->
+    <div id="invoiceWatermark" style="position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden;">
+      <img src="https://cdn.jsdelivr.net/gh/aminur019/masum@main/img/logo.png"
+           alt="" crossorigin="anonymous" data-watermark="main"
+           style="position:absolute;top:50%;left:50%;width:340px;height:340px;object-fit:contain;
+                  transform:translate(-50%,-50%) rotate(-22deg);opacity:0.07;">
+      <img src="https://cdn.jsdelivr.net/gh/aminur019/masum@main/img/logo.png"
+           alt="" crossorigin="anonymous" data-watermark="sm"
+           style="position:absolute;top:14%;left:5%;width:100px;opacity:0.05;transform:rotate(-25deg);">
+      <img src="https://cdn.jsdelivr.net/gh/aminur019/masum@main/img/logo.png"
+           alt="" crossorigin="anonymous" data-watermark="sm"
+           style="position:absolute;top:58%;right:6%;width:130px;opacity:0.05;transform:rotate(20deg);">
+      <img src="https://cdn.jsdelivr.net/gh/aminur019/masum@main/img/logo.png"
+           alt="" crossorigin="anonymous" data-watermark="sm"
+           style="position:absolute;bottom:8%;left:38%;width:120px;opacity:0.05;transform:rotate(-15deg);">
+    </div>
+
+    <!-- HEADER -->
+    <div style="background:linear-gradient(135deg,#263D2B 0%,#1c2e20 55%,#0f1a12 100%);color:white;padding:28px 32px;position:relative;overflow:hidden;z-index:1;">
+      <div style="position:absolute;right:-50px;top:-50px;width:200px;height:200px;background:rgba(232,217,185,0.06);border-radius:50%;"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;position:relative;">
+        <div style="display:flex;align-items:center;gap:14px;">
+          <div style="width:56px;height:56px;border-radius:15px;overflow:hidden;background:#FAF6F0;border:1.5px solid rgba(232,217,185,0.3);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+            <img id="invLogoImg"
+                 src="https://cdn.jsdelivr.net/gh/aminur019/masum@main/img/logo.png"
+                 alt=""
+                 crossorigin="anonymous"
+                 style="width:100%;height:100%;object-fit:contain;">
+          </div>
+          <div>
+            <div style="font-family:Sora,'Hind Siliguri',sans-serif;font-size:26px;font-weight:800;line-height:1;">Shopner <span style="color:#B77B42;">Ponno</span></div>
+            <div style="font-size:9.5px;letter-spacing:3px;opacity:0.75;margin-top:6px;font-weight:700;">YOUR DREAM SHOP</div>
+          </div>
+        </div>
+        <div style="text-align:right;font-size:10.5px;line-height:1.65;opacity:0.92;">
+          <div style="font-weight:800;font-size:11px;margin-bottom:4px;letter-spacing:1.5px;color:#B77B42;">INVOICE</div>
+          <div style="font-family:Sora,sans-serif;font-weight:700;">+8801971-172307</div>
+          <div>hello@shopnerponno.com</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- VOUCHER BAR -->
+    <div style="background:#FAF6F0;border-bottom:2px solid #E8D9B9;padding:14px 32px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;position:relative;z-index:1;">
+      <div><div style="color:#78716c;font-size:9.5px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700;">Voucher No.</div><div style="font-family:Sora,sans-serif;font-weight:800;color:#263D2B;font-size:15px;margin-top:2px;" id="invOrderId">SP-0000</div></div>
+      <div><div style="color:#78716c;font-size:9.5px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700;">Date</div><div style="font-weight:600;color:#1c1917;font-size:12px;margin-top:3px;" id="invOrderDate">—</div></div>
+      <div><div style="color:#78716c;font-size:9.5px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700;">Payment</div><div style="font-weight:800;color:#B77B42;font-size:12.5px;margin-top:2px;" id="invPayment">—</div></div>
+    </div>
+
+    <!-- CONTENT -->
+    <div style="padding:24px 32px;position:relative;z-index:1;">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:22px;">
+        <div style="background:#fafaf9;border-left:4px solid #71875A;padding:14px 16px;border-radius:8px;">
+          <div style="font-size:9.5px;font-weight:800;color:#263D2B;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px;">Customer Details</div>
+          <div style="font-size:12px;line-height:1.7;">
+            <div style="font-weight:700;color:#1c1917;font-size:13px;" id="invCustomerName">—</div>
+            <div id="invCustomerPhone" style="color:#57534e;">—</div>
+            <div id="invCustomerAddress" style="color:#57534e;font-size:11.5px;margin-top:2px;">—</div>
+          </div>
+        </div>
+        <div id="invPaymentBox" style="background:#fff7ed;border-left:4px solid #B77B42;padding:14px 16px;border-radius:8px;"></div>
+      </div>
+      <div style="margin-bottom:20px;">
+        <div style="font-size:9.5px;font-weight:800;color:#263D2B;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:10px;display:flex;align-items:center;gap:6px;"><span style="display:inline-block;width:14px;height:2px;background:#71875A;"></span> Ordered Items <span id="invItemCount"></span></div>
+        <div id="invItems"></div>
+      </div>
+      <div style="display:flex;justify-content:flex-end;margin-bottom:22px;">
+        <div style="width:280px;background:linear-gradient(135deg,#FAF6F0,#E8D9B9);border-radius:12px;padding:16px 20px;border:1px solid #E8D9B9;" id="invTotals"></div>
+      </div>
+      <div style="border-top:2px dashed #d6d3d1;padding-top:16px;text-align:center;font-size:10px;color:#78716c;line-height:1.7;">
+        <div style="font-family:Sora,sans-serif;font-weight:800;color:#263D2B;margin-bottom:6px;font-size:12.5px;">ধন্যবাদ Shopner Ponno থেকে কেনাকাটার জন্য!</div>
+        <div style="color:#57534e;">ভেজাল প্রমাণে ১০০% টাকা ফেরত গ্যারান্টি • প্রতিটি প্রোডাক্ট ল্যাব টেস্টেড</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ============================================================
+   CONFIG
+   ============================================================ */
+const CONFIG = {
+  whatsappNumber: '8801971172307',
+  whatsappDisplay: '+8801971-172307',
+  deliveryInside: 60,
+  deliveryOutside: 120,
+  freeDeliveryThreshold: 1000
+};
+
+/* ✅ jsDelivr CDN — CORS-safe, html2canvas-এ সরাসরি কাজ করে */
+const LOGO_URL = "https://cdn.jsdelivr.net/gh/aminur019/masum@main/img/logo.png";
+const LOGO_PROXIES = [
+  "https://images.weserv.nl/?url=" + encodeURIComponent(LOGO_URL.replace(/^https?:\/\//,'')),
+  "https://api.allorigins.win/raw?url=" + encodeURIComponent(LOGO_URL),
+  "https://corsproxy.io/?" + encodeURIComponent(LOGO_URL)
+];
+
+/* ============================================================
+   PROMO CODES — occasional offers
+   ============================================================ */
+const PROMO_CODES = {
+  'WELCOME10': {
+    code:'WELCOME10', type:'percent', value:10, minSubtotal:500, maxDiscount:500,
+    label:'১০% ছাড়', description:'সর্বনিম্ন ৳৫০০ অর্ডারে ১০% ছাড়',
+    active: true, validFrom:'2026-01-01T00:00:00', validUntil:'2026-12-31T23:59:59'
+  },
+  'SAVE100': {
+    code:'SAVE100', type:'flat', value:100, minSubtotal:800, maxDiscount:100,
+    label:'৳১০০ ফ্ল্যাট ছাড়', description:'সর্বনিম্ন ৳৮০০ অর্ডারে ৳১০০ ছাড়',
+    active: true, validFrom:'2026-01-01T00:00:00', validUntil:'2026-12-31T23:59:59'
+  },
+  'FREESHIP': {
+    code:'FREESHIP', type:'freeship', value:0, minSubtotal:0, maxDiscount:0,
+    label:'ফ্রি ডেলিভারি', description:'ডেলিভারি চার্জ সম্পূর্ণ ফ্রি',
+    active: true, validFrom:'2026-01-01T00:00:00', validUntil:'2026-12-31T23:59:59'
+  },
+  'MEGA15': {
+    code:'MEGA15', type:'percent', value:15, minSubtotal:1500, maxDiscount:700,
+    label:'১৫% ছাড়', description:'সর্বনিম্ন ৳১৫০০ অর্ডারে ১৫% ছাড়',
+    active: true, validFrom:'2026-01-01T00:00:00', validUntil:'2026-12-31T23:59:59'
+  }
+};
+
+function isPromoActive(cfg){
+  if (!cfg || !cfg.active) return false;
+  const now = Date.now();
+  if (cfg.validFrom && now < new Date(cfg.validFrom).getTime()) return false;
+  if (cfg.validUntil && now > new Date(cfg.validUntil).getTime()) return false;
+  return true;
+}
+function getActivePromoCodes(){
+  return Object.keys(PROMO_CODES).filter(k => isPromoActive(PROMO_CODES[k]));
+}
+
+/* ============================================================
+   STORAGE
+   ============================================================ */
+const STORAGE = {
+  reviews: 'sp_reviews_v3',
+  globalComments: 'sp_global_comments_v3',
+  newsletter: 'sp_newsletter_v3',
+  wishlist: 'sp_wishlist_v3',
+  cart: 'sp_cart_v3',
+  promo: 'sp_promo_v3'
+};
+function storageGet(k, f){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : f; }catch(e){ return f; } }
+function storageSet(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+
+/* ============================================================
+   PRODUCTS
+   ============================================================ */
+const products = [
+  {id:1,name:"সুন্দরবনের খাঁটি মধু - ১ কেজি",cat:"মধু",price:850,old:1050,rating:4.9,reviews:342,img:"https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=700&q=80",desc:"সুন্দরবন থেকে সংগ্রহ করা ১০০% খাঁটি মধু। কোনো চিনি মেশানো নেই।",badge:"BEST SELLER"},
+  {id:2,name:"খাঁটি গাওয়া ঘি - ৫০০ গ্রাম",cat:"ঘি",price:750,old:900,rating:4.9,reviews:289,img:"https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=700&q=80",desc:"দেশি গরুর দুধ থেকে তৈরি, দানাদার খাঁটি ঘি।",badge:"PREMIUM"},
+  {id:3,name:"অর্গানিক লাল চাল - ৫ কেজি",cat:"চাল",price:650,old:750,rating:4.8,reviews:198,img:"https://images.unsplash.com/photo-1586201375761-83865001e31c?w=700&q=80",desc:"কীটনাশক মুক্ত লাল চাল, ডায়াবেটিস রোগীদের জন্য ভালো।",badge:""},
+  {id:4,name:"হলুদের গুঁড়া - ৫০০ গ্রাম",cat:"মসলা",price:280,old:340,rating:4.8,reviews:156,img:"https://images.unsplash.com/photo-1615485500834-bc10199bc727?w=700&q=80",desc:"খুলনার বিখ্যাত কাঁচা হলুদ শুকিয়ে গুঁড়া করা।",badge:""},
+  {id:5,name:"মরিচের গুঁড়া - ৫০০ গ্রাম",cat:"মসলা",price:320,old:380,rating:4.7,reviews:145,img:"https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=700&q=80",desc:"ঝাল ও রং দুটোই সেরা।",badge:""},
+  {id:6,name:"সরিষার তেল - ১ লিটার",cat:"ঘি",price:380,old:450,rating:4.9,reviews:412,img:"https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=80",desc:"কাঠের ঘানিতে ভাঙা খাঁটি সরিষার তেল।",badge:"BEST SELLER"},
+  {id:7,name:"কাজু বাদাম - ৫০০ গ্রাম",cat:"ড্রাই",price:680,old:800,rating:4.8,reviews:120,img:"https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=700&q=80",desc:"প্রিমিয়াম সাইজের কাজু, রোস্টেড।",badge:""},
+  {id:8,name:"খেজুর - আজওয়া ৫০০ গ্রাম",cat:"ড্রাই",price:950,old:1150,rating:4.9,reviews:210,img:"https://images.unsplash.com/photo-1593904308074-e1a8f56f2a02?w=700&q=80",desc:"মদিনার অরিজিনাল আজওয়া খেজুর।",badge:"PREMIUM"},
+  {id:9,name:"চিয়া সিড - ৫০০ গ্রাম",cat:"ড্রাই",price:550,old:650,rating:4.7,reviews:98,img:"https://images.unsplash.com/photo-1515543904379-3d757afe72e4?w=700&q=80",desc:"ওজন কমাতে ও এনার্জির জন্য সেরা।",badge:""},
+  {id:10,name:"অর্গানিক বাসমতী চাল - ২ কেজি",cat:"চাল",price:520,old:620,rating:4.8,reviews:87,img:"https://images.unsplash.com/photo-1567337710282-00832b415979?w=700&q=80",desc:"সুগন্ধি লম্বা দানার বাসমতী।",badge:""},
+  {id:11,name:"কালোজিরা - ২৫০ গ্রাম",cat:"মসলা",price:220,old:280,rating:4.8,reviews:134,img:"https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=700&q=80",desc:"খাঁটি কালোজিরা, উন্নত মানের।",badge:""},
+  {id:12,name:"খাঁটি নারকেল তেল - ৫০০ মিলি",cat:"ঘি",price:420,old:500,rating:4.9,reviews:267,img:"https://images.unsplash.com/photo-1601049676869-702ea24cfd58?w=700&q=80",desc:"কোল্ড প্রেসড নারকেল তেল, চুল ও রান্নার জন্য।",badge:""},
+  {id:13,name:"মিক্সড ড্রাই ফ্রুটস - ১ কেজি",cat:"ড্রাই",price:1250,old:1500,rating:4.9,reviews:178,img:"https://images.unsplash.com/photo-1596591606975-97ee5cef3a1e?w=700&q=80",desc:"বাদাম, কিসমিস, খেজুর, কাজু মিক্স।",badge:"COMBO"},
+  {id:14,name:"দেশি মসুর ডাল - ১ কেজি",cat:"ফ্রেশ",price:180,old:220,rating:4.7,reviews:201,img:"https://images.unsplash.com/photo-1585996489349-5a4a2b2e0b8c?w=700&q=80",desc:"দেশি জাতের মসুর ডাল, দ্রুত সিদ্ধ হয়।",badge:""},
+  {id:15,name:"জিরা গুঁড়া - ২৫০ গ্রাম",cat:"মসলা",price:260,old:310,rating:4.8,reviews:112,img:"https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=700&q=80",desc:"টাটকা জিরা ভেজে গুঁড়া করা।",badge:""},
+  {id:16,name:"আখের গুড় - ১ কেজি",cat:"ফ্রেশ",price:290,old:350,rating:4.9,reviews:189,img:"https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?w=700&q=80",desc:"খেজুরের গুড়ের মতো মিষ্টি আখের গুড়।",badge:""},
+  {id:17,name:"পিনাট বাটার - ৪০০ গ্রাম",cat:"ড্রাই",price:450,old:540,rating:4.7,reviews:76,img:"https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=700&q=80",desc:"চিনি ছাড়া, ১০০% বাদাম দিয়ে তৈরি।",badge:""},
+  {id:18,name:"গ্রিন টি - ২০০ গ্রাম",cat:"ফ্রেশ",price:380,old:450,rating:4.8,reviews:145,img:"https://images.unsplash.com/photo-1561336313-0bd5e0b27ec8?w=700&q=80",desc:"সিলেটের বাগানের ফ্রেশ গ্রিন টি।",badge:""},
+  {id:19,name:"কাঠ বাদাম - ৫০০ গ্রাম",cat:"ড্রাই",price:720,old:850,rating:4.9,reviews:156,img:"https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=700&q=80",desc:"বড় দানার ক্যালিফোর্নিয়া কাঠ বাদাম।",badge:""},
+  {id:20,name:"অর্গানিক ভেজিটেবল কম্বো - ৫ কেজি",cat:"ফ্রেশ",price:890,old:1100,rating:5.0,reviews:321,img:"https://images.unsplash.com/photo-1540420773420-3366772f4999?w=700&q=80",desc:"সপ্তাহের সব টাটকা সবজি এক বক্সে।",badge:"COMBO"}
+];
+
+const defaultReviews = {
+  1:[{name:"রহিমা খাতুন",text:"মধুটা একদম খাঁটি, চিনি মেশানো নেই। বাচ্চাদের জন্য নিলাম, খুব ভালো লেগেছে।",rating:5,date:"২ দিন আগে",approved:true},{name:"সাব্বির আহমেদ",text:"সুন্দরবনের মধুর স্বাদই আলাদা। প্যাকেজিং ভালো ছিল, দ্রুত ডেলিভারি পেয়েছি।",rating:5,date:"১ সপ্তাহ আগে",approved:true},{name:"মেহেদী হাসান",text:"দাম একটু বেশি মনে হলো, তবে মানের তুলনায় ঠিক আছে।",rating:4,date:"২ সপ্তাহ আগে",approved:true}],
+  2:[{name:"আরিফ হোসেন",text:"ঘি এর দানাদার ভাব আর ঘ্রাণ একদম খাঁটি গাওয়া ঘি এর মতো। অসাধারণ!",rating:5,date:"৩ দিন আগে",approved:true},{name:"নুসরাত জাহান",text:"গরম ভাতের সাথে ঘি-মাখা—— স্বর্গীয় স্বাদ। পরিবারের সবাই পছন্দ করেছে।",rating:5,date:"১ সপ্তাহ আগে",approved:true}],
+  3:[{name:"করিম শেখ",text:"লাল চাল রান্না করে দেখলাম, একদম গ্রামের স্বাদ।",rating:5,date:"৪ দিন আগে",approved:true}],
+  4:[{name:"ফাতেমা বেগম",text:"হলুদের রং আর ঘ্রাণ একদম খাঁটি।",rating:5,date:"২ দিন আগে",approved:true}],
+  5:[{name:"শাহানা পারভীন",text:"মরিচের গুঁড়া খুব ঝাল আর রংও সুন্দর লাল।",rating:5,date:"৩ দিন আগে",approved:true}],
+  6:[{name:"মাহমুদা খানম",text:"সরিষার তেলের ঝাঁঝ একদম খাঁটি।",rating:5,date:"২ দিন আগে",approved:true}],
+  7:[{name:"জাহিদুল ইসলাম",text:"কাজু বাদাম বড় সাইজের এবং রোস্টেড।",rating:5,date:"৪ দিন আগে",approved:true}],
+  8:[{name:"হাসান মাহমুদ",text:"আজওয়া খেজুর একদম মদিনার অরিজিনাল।",rating:5,date:"৩ দিন আগে",approved:true}],
+  9:[{name:"সাদিয়া রহমান",text:"চিয়া সিড দিয়ে স্মুদি বানাচ্ছি।",rating:5,date:"৫ দিন আগে",approved:true}],
+  10:[{name:"ইকবাল হোসেন",text:"বাসমতী চালের সুগন্ধ পুরো ঘরে ছড়ায়।",rating:5,date:"৩ দিন আগে",approved:true}],
+  11:[{name:"আব্দুল্লাহ আল মামুন",text:"কালোজিরা ছোট হলেও গুণে ভরপুর।",rating:5,date:"২ দিন আগে",approved:true}],
+  12:[{name:"শিরিন আক্তার",text:"নারকেল তেল চুলে ব্যবহার করছি।",rating:5,date:"৪ দিন আগে",approved:true}],
+  13:[{name:"মেহেদী হাসান",text:"মিক্সড ড্রাই ফ্রুটস পরিবারের সবার পছন্দ।",rating:5,date:"২ দিন আগে",approved:true}],
+  14:[{name:"নাজমুল হক",text:"দেশি মসুর ডাল রান্না হয় দ্রুত।",rating:5,date:"৩ দিন আগে",approved:true}],
+  15:[{name:"জান্নাতুল ফেরদৌস",text:"জিরার গুঁড়া খুব সূক্ষ্ম।",rating:5,date:"৪ দিন আগে",approved:true}],
+  16:[{name:"আশরাফুল ইসলাম",text:"আখের গুড় সত্যিই খাঁটি।",rating:5,date:"২ দিন আগে",approved:true}],
+  17:[{name:"তাসনিম আহমেদ",text:"পিনাট বাটার চিনি ছাড়া।",rating:5,date:"৫ দিন আগে",approved:true}],
+  18:[{name:"মাহবুব আলম",text:"গ্রিন টি সিলেটের বাগানের।",rating:5,date:"৩ দিন আগে",approved:true}],
+  19:[{name:"শাহরিয়ার কবির",text:"কাঠ বাদাম বড় আর ফ্রেশ।",rating:5,date:"৪ দিন আগে",approved:true}],
+  20:[{name:"ফারহান আহমেদ",text:"সবজি কম্বো বক্স—— টাটকা আর দামে সাশ্রয়ী।",rating:5,date:"২ দিন আগে",approved:true}]
+};
+
+const heroes = [
+  {title:"১০০% অর্গানিক<br>ফ্রেশ ফুড",sub:"খামার থেকে সরাসরি আপনার বাসায়",img:"https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600&q=80",cta:"এখনই অর্ডার করুন",tag:"100% ORGANIC"},
+  {title:"সুন্দরবনের<br>খাঁটি মধু",sub:"ভেজাল প্রমাণে ১০০% টাকা ফেরত",img:"https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=1600&q=80",cta:"মধু কিনুন",tag:"PURE HONEY"},
+  {title:"সারা বাংলাদেশে<br>ডেলিভারি",sub:"ঢাকায় ২৪ ঘণ্টা, ঢাকার বাইরে ৪৮ ঘণ্টা",img:"https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=1600&q=80",cta:"প্রোডাক্ট দেখুন",tag:"FAST DELIVERY"}
+];
+
+const homeReviews = [
+  {name:"রহিমা খাতুন",city:"খুলনা",text:"মধুটা একদম খাঁটি। বাচ্চাদের জন্য নিলাম, খুব ভালো লেগেছে। আবার অর্ডার করবো।",img:"https://i.pravatar.cc/100?img=47",stars:5},
+  {name:"আরিফ হোসেন",city:"ঢাকা",text:"ঘি আর সরিষার তেলের কোয়ালিটি অসাধারণ। দাম একটু বেশি হলেও জিনিস ১০০% অরিজিনাল।",img:"https://i.pravatar.cc/100?img=12",stars:5},
+  {name:"নুসরাত জাহান",city:"যশোর",text:"ডেলিভারি খুব ফাস্ট। ১ দিনেই পেয়ে গেছি। প্যাকেজিং ও খুব সুন্দর ছিল।",img:"https://i.pravatar.cc/100?img=32",stars:5},
+  {name:"করিম শেখ",city:"সাতক্ষীরা",text:"চালটা রান্না করে দেখলাম, একদম গ্রামের স্বাদ। এখন থেকে এখান থেকেই নিবো।",img:"https://i.pravatar.cc/100?img=68",stars:5}
+];
+
+const upcomingProducts = [
+  {name:"কালোজিরা তেল",date:"১৫ নভেম্বর",img:"https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f?w=600&q=80"},
+  {name:"সুন্দরবনের খাঁটি মধু",date:"২০ নভেম্বর",img:"https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=600&q=80"},
+  {name:"অর্গানিক গুড়",date:"২৫ নভেম্বর",img:"https://images.unsplash.com/photo-1596591606975-97ee5cef3a1e?w=600&q=80"},
+  {name:"দেশি মুরগির ডিম",date:"১ ডিসেম্বর",img:"https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=600&q=80"}
+];
+
+const PAY_CONFIG = {
+  'bKash': {type:'mobile',name:'bKash',shortName:'bK',color:'#e2136e',bg:'#fdf2f6',subtitle:'Send Money করুন',numberDisplay:'+8801971-172307',numberRaw:'01971172307',refPattern:/^[A-Z0-9]{8,12}$/i,steps:['bKash অ্যাপ খুলুন অথবা <b>*247#</b> ডায়াল করুন','<b>Send Money</b> অপশন সিলেক্ট করুন','নম্বর: <b>01971172307</b> দিন','পরিমাণ: <b>৳{total}</b> লিখুন','PIN দিয়ে কনফার্ম করুন','SMS থেকে Transaction ID কপি করুন']},
+  'Nagad': {type:'mobile',name:'Nagad',shortName:'NG',color:'#f6921e',bg:'#fff8ed',subtitle:'Send Money করুন',numberDisplay:'+8801971-172307',numberRaw:'01971172307',refPattern:/^[A-Z0-9]{8,12}$/i,steps:['Nagad অ্যাপ খুলুন অথবা <b>*167#</b> ডায়াল করুন','<b>Send Money</b> সিলেক্ট করুন','নম্বর: <b>01971172307</b> দিন','পরিমাণ: <b>৳{total}</b> লিখুন','PIN দিয়ে কনফার্ম করুন','SMS থেকে Transaction ID কপি করুন']},
+  'Rocket': {type:'mobile',name:'Rocket',shortName:'RK',color:'#8b2a8b',bg:'#faf2fa',subtitle:'Send Money করুন',numberDisplay:'+8801971-172307-9',numberRaw:'019711723079',refPattern:/^[A-Z0-9]{8,14}$/i,steps:['Rocket অ্যাপ খুলুন অথবা <b>*322#</b> ডায়াল করুন','<b>Send Money</b> সিলেক্ট করুন','নম্বর: <b>019711723079</b> দিন','পরিমাণ: <b>৳{total}</b> লিখুন','PIN দিয়ে কনফার্ম করুন','SMS থেকে TxnID কপি করুন']},
+  'Upay': {type:'mobile',name:'Upay',shortName:'UP',color:'#1f8fff',bg:'#eef7ff',subtitle:'Send Money করুন',numberDisplay:'+8801971-172307',numberRaw:'01971172307',refPattern:/^[A-Z0-9]{8,12}$/i,steps:['Upay অ্যাপ খুলুন অথবা <b>*268#</b> ডায়াল করুন','<b>Send Money</b> সিলেক্ট করুন','নম্বর: <b>01971172307</b> দিন','পরিমাণ: <b>৳{total}</b> লিখুন','PIN দিয়ে কনফার্ম করুন','SMS থেকে Transaction ID কপি করুন']},
+  'ব্যাংক ট্রান্সফার': {type:'bank',name:'ব্যাংক ট্রান্সফার',shortName:'BK',color:'#0f172a',bg:'#f1f5f9',subtitle:'অ্যাকাউন্টে টাকা পাঠান',bank:'Dutch Bangla Bank Ltd.',accountName:'Shopner Ponno',accountNo:'1234567890',branch:'Khulna Main',routing:'090261234',refPattern:/^[A-Z0-9]{6,20}$/i}
+};
+
+let cart = storageGet(STORAGE.cart, []);
+let wishlist = storageGet(STORAGE.wishlist, []);
+let currentCat = 'all';
+let heroIdx = 0;
+let homeReviewIdx = 0;
+let qty = 1;
+let pendingOrder = null;
+let currentProductId = null;
+let currentProductRating = 0;
+let lastPaymentMethod = '';
+let heroTimer = null;
+let heroPaused = false;
+let appliedPromo = storageGet(STORAGE.promo, null);
+
+function escapeHtml(s){
+  if(!s) return '';
+  return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+function formatTk(n){ return '৳' + Number(n).toLocaleString('en-IN'); }
+
+/* ============================================================
+   LOGO HELPERS (PDF-safe)
+   ============================================================ */
+function loadImageSafe(src){
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    img.crossOrigin = 'anonymous';
+    img.onload = () => resolve(img);
+    img.onerror = () => reject(new Error('fail: ' + src));
+    img.src = src;
+    setTimeout(() => reject(new Error('timeout: ' + src)), 8000);
+  });
+}
+function _imgToDataURL(img){
+  const size = 200;
+  const c = document.createElement('canvas');
+  c.width = size; c.height = size;
+  const ctx = c.getContext('2d');
+  ctx.clearRect(0, 0, size, size);
+  const ratio = Math.min(size / img.width, size / img.height);
+  const w = img.width * ratio, h = img.height * ratio;
+  ctx.drawImage(img, (size - w) / 2, (size - h) / 2, w, h);
+  return c.toDataURL('image/png');
+}
+function generateFallbackLogo(){
+  const size = 200;
+  const c = document.createElement('canvas');
+  c.width = size; c.height = size;
+  const ctx = c.getContext('2d');
+  const grd = ctx.createLinearGradient(0, 0, size, size);
+  grd.addColorStop(0, '#9CB590');
+  grd.addColorStop(0.55, '#71875A');
+  grd.addColorStop(1, '#263D2B');
+  ctx.fillStyle = grd;
+  ctx.fillRect(0, 0, size, size);
+  ctx.fillStyle = '#FAF6F0';
+  ctx.font = 'bold 120px Sora, Arial, sans-serif';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText('S', size / 2, size / 2 + 8);
+  return c.toDataURL('image/png');
+}
+async function getLogoDataURL(){
+  try {
+    const img = await loadImageSafe(LOGO_URL);
+    console.log('✅ Logo loaded from jsDelivr');
+    return _imgToDataURL(img);
+  } catch(e){ console.warn('Direct jsDelivr logo failed:', e.message); }
+  for(const proxy of LOGO_PROXIES){
+    try {
+      const img = await loadImageSafe(proxy);
+      console.log('✅ Logo loaded via proxy:', proxy.slice(0, 40));
+      return _imgToDataURL(img);
+    } catch(e){ console.warn('Proxy failed:', proxy.slice(0, 40)); }
+  }
+  console.warn('All logo sources failed — using fallback S logo');
+  return generateFallbackLogo();
+}
+async function ensureInvoiceImagesLoaded(){
+  const imgs = Array.from(document.querySelectorAll('#invoiceTemplate img'));
+  await Promise.all(imgs.map(img => {
+    if (img.complete && img.naturalWidth > 0) return Promise.resolve();
+    return new Promise(res => {
+      img.onload = () => res();
+      img.onerror = () => res();
+      setTimeout(res, 3000);
+    });
+  }));
+}
+
+/* ============================================================
+   PROMO LOGIC
+   ============================================================ */
+function computePromoDiscount(subtotal, promoCode){
+  if(!promoCode) return 0;
+  const cfg = PROMO_CODES[promoCode];
+  if(!cfg || !isPromoActive(cfg)) return 0;
+  if(subtotal < cfg.minSubtotal) return 0;
+  if(cfg.type === 'percent'){
+    let d = Math.round(subtotal * cfg.value / 100);
+    if(cfg.maxDiscount) d = Math.min(d, cfg.maxDiscount);
+    return d;
+  }
+  if(cfg.type === 'flat') return Math.min(cfg.value, subtotal);
+  return 0;
+}
+function applyPromo(){
+  const input = document.getElementById('promoInput');
+  const msg = document.getElementById('promoMsg');
+  if(!input || !msg) return;
+  const code = (input.value || '').trim().toUpperCase();
+  msg.classList.remove('show');
+  input.classList.remove('error');
+  if(!code){ msg.textContent = 'প্রোমো কোড লিখুন'; msg.classList.add('show'); input.classList.add('error'); return; }
+  if(!PROMO_CODES[code] || !isPromoActive(PROMO_CODES[code])){ msg.textContent = '❌ এই প্রোমো কোডটি সক্রিয় নয়'; msg.classList.add('show'); input.classList.add('error'); return; }
+  const subtotal = computeTotals().subtotal;
+  const cfg = PROMO_CODES[code];
+  if(subtotal < cfg.minSubtotal){ msg.textContent = `⚠️ এই কোডের জন্য সর্বনিম্ন ৳${cfg.minSubtotal} অর্ডার প্রয়োজন`; msg.classList.add('show'); input.classList.add('error'); return; }
+  appliedPromo = code;
+  storageSet(STORAGE.promo, code);
+  showToast(`✅ "${code}" প্রয়োগ হয়েছে — ${cfg.label}`, 'success');
+  updateCart();
+}
+function removePromo(){
+  appliedPromo = null;
+  storageSet(STORAGE.promo, null);
+  const inp = document.getElementById('promoInput');
+  if(inp) inp.value = '';
+  showToast('প্রোমো কোড সরানো হয়েছে', 'info');
+  updateCart();
+}
+function quickPromo(code){
+  const inp = document.getElementById('promoInput');
+  if(inp){ inp.value = code; applyPromo(); }
+}
+function renderPromoUI(){
+  const section = document.getElementById('promoSection');
+  const appliedBox = document.getElementById('promoAppliedBox');
+  const inputWrap = document.getElementById('promoInputWrap');
+  const chipsWrap = document.getElementById('promoChipsWrap');
+  const chipsContainer = document.getElementById('promoChips');
+  const bannerSection = document.getElementById('promoBannerSection');
+  const bannerTitle = document.getElementById('promoBannerTitle');
+  const bannerSub = document.getElementById('promoBannerSub');
+  if(!section) return;
+  const activeCodes = getActivePromoCodes();
+  if(!activeCodes.length){
+    section.classList.add('hidden');
+    if(bannerSection) bannerSection.classList.add('hidden');
+    if(appliedPromo){ appliedPromo = null; storageSet(STORAGE.promo, null); }
+    return;
+  }
+  section.classList.remove('hidden');
+  if(bannerSection && bannerTitle && bannerSub){
+    bannerSection.classList.remove('hidden');
+    const firstCode = activeCodes[0];
+    const cfg = PROMO_CODES[firstCode];
+    bannerTitle.innerHTML = `স্পেশাল অফার: <span class="bg-white/25 px-2 py-0.5 rounded-md font-display">${firstCode}</span>`;
+    bannerSub.textContent = cfg.description;
+  }
+  if(appliedPromo && PROMO_CODES[appliedPromo] && isPromoActive(PROMO_CODES[appliedPromo])){
+    const cfg = PROMO_CODES[appliedPromo];
+    document.getElementById('promoAppliedCode').textContent = cfg.code;
+    document.getElementById('promoAppliedLabel').textContent = cfg.label;
+    appliedBox.classList.remove('hidden');
+    inputWrap.classList.add('hidden');
+  } else {
+    appliedBox.classList.add('hidden');
+    inputWrap.classList.remove('hidden');
+  }
+  if(chipsContainer && chipsWrap){
+    chipsWrap.classList.remove('hidden');
+    chipsContainer.innerHTML = activeCodes.map(code => {
+      const cfg = PROMO_CODES[code];
+      return `<button onclick="quickPromo('${code}')" class="text-[10px] bg-olive-100 text-forest-700 hover:bg-olive-200 px-2 py-0.5 rounded font-mono font-bold transition" title="${cfg.description}">${code}</button>`;
+    }).join('');
+  }
+}
+
+function computeTotals(){
+  if(!cart.length) return {subtotal:0, delivery:0, discount:0, total:0, promo:null, freeShip:false};
+  const subtotal = cart.reduce((a,c) => { const p = products.find(x => x.id === c.id); return a + (p ? p.price * c.qty : 0); }, 0);
+  const zone = document.getElementById('deliveryZone')?.value || 'inside';
+  let delivery = zone === 'inside' ? CONFIG.deliveryInside : CONFIG.deliveryOutside;
+  const promo = appliedPromo && PROMO_CODES[appliedPromo] && isPromoActive(PROMO_CODES[appliedPromo]) ? PROMO_CODES[appliedPromo] : null;
+  const discount = computePromoDiscount(subtotal, appliedPromo);
+  const freeShip = (promo && promo.type === 'freeship' && subtotal >= promo.minSubtotal) || subtotal >= CONFIG.freeDeliveryThreshold;
+  if(freeShip) delivery = 0;
+  const total = Math.max(0, subtotal - discount + delivery);
+  return {subtotal, delivery, discount, total, promo: appliedPromo, freeShip};
+}
+
+let toastTimer = null;
+function showToast(msg, type='info'){
+  const t = document.getElementById('toast');
+  if(!t) return;
+  t.innerHTML = msg;
+  t.classList.remove('hidden');
+  t.style.opacity = '1';
+  t.style.transform = 'translate(-50%, 0)';
+  t.style.background = type === 'error' ? '#991b1b' : type === 'success' ? '#166534' : '#263D2B';
+  if(toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => {
+    t.style.opacity = '0';
+    t.style.transform = 'translate(-50%, 20px)';
+    setTimeout(() => t.classList.add('hidden'), 300);
+  }, 3500);
+}
+
+function fallbackCopy(text, cb){
+  const ta = document.createElement('textarea');
+  ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); cb && cb(); } catch(e){}
+  document.body.removeChild(ta);
+}
+function copyText(text, btn){
+  const showDone = () => {
+    const orig = btn.innerHTML;
+    btn.innerHTML = '<i class="fa-solid fa-check"></i>';
+    btn.classList.add('copy-flash');
+    setTimeout(() => { btn.innerHTML = orig; btn.classList.remove('copy-flash'); }, 1400);
+    showToast('কপি হয়েছে', 'success');
+  };
+  if(navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(text).then(showDone).catch(() => fallbackCopy(text, showDone));
+  } else fallbackCopy(text, showDone);
+}
+function openWhatsApp(message){
+  const text = encodeURIComponent(message || 'আসসালামু আলাইকুম, আমি Shopner Ponno থেকে অর্ডার করতে চাই।');
+  const url = `https://api.whatsapp.com/send?phone=${CONFIG.whatsappNumber}&text=${text}`;
+  const win = window.open(url, '_blank');
+  if(!win) window.location.href = url;
+}
+
+function toggleMenu(){
+  const overlay = document.getElementById('mobileMenuOverlay');
+  const btn = document.getElementById('menuBtn');
+  const isHidden = overlay.classList.contains('hidden');
+  if(isHidden){
+    overlay.classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+    btn.setAttribute('aria-expanded','true');
+    updateMobileBadges();
+  } else {
+    overlay.classList.add('hidden');
+    document.body.style.overflow = '';
+    btn.setAttribute('aria-expanded','false');
+  }
+}
+function updateMobileBadges(){
+  const wc = document.getElementById('mobileWishCount');
+  const cc = document.getElementById('mobileCartCount');
+  if(wc) wc.textContent = wishlist.length;
+  if(cc) cc.textContent = cart.reduce((a,c) => a + c.qty, 0);
+}
+
+function renderHero(){
+  const el = document.getElementById('heroSlides');
+  if(!el) return;
+  el.innerHTML = heroes.map((h,i) => `
+    <div class="hero-slide ${i===0?'active':''}">
+      <img src="${h.img}" class="w-full h-full object-cover" alt="${h.tag}" ${i===0?'':'loading="lazy"'}>
+      <div class="absolute inset-0 bg-gradient-to-r from-forest-950/90 via-forest-950/55 to-forest-950/25"></div>
+      <div class="absolute inset-0 flex items-center">
+        <div class="max-w-7xl mx-auto px-4 lg:px-6 w-full text-white">
+          <div class="max-w-2xl">
+            <span class="inline-flex items-center gap-2 bg-white/10 backdrop-blur border border-white/20 px-4 py-1.5 rounded-full text-[11px] font-bold tracking-wide"><i class="fa-solid fa-leaf text-olive-400"></i> ${h.tag}</span>
+            <h1 class="text-[32px] sm:text-[46px] lg:text-[62px] font-display font-extrabold leading-[1.08] mt-4 sm:mt-5">${h.title}</h1>
+            <p class="text-sm sm:text-base lg:text-lg text-white/80 mt-3 sm:mt-4 max-w-lg">${h.sub}</p>
+            <div class="flex flex-wrap gap-2.5 sm:gap-3 mt-6 sm:mt-7">
+              <a href="#products" class="btn btn-accent text-[14px] sm:text-[15px]">${h.cta} <i class="fa-solid fa-arrow-right text-xs"></i></a>
+              <a href="#about" class="btn bg-white/10 hover:bg-white/20 text-white border border-white/25 px-5 sm:px-6 py-3 backdrop-blur text-[14px] sm:text-[15px]">আমাদের গল্প</a>
+            </div>
+            <div class="flex flex-wrap gap-4 sm:gap-6 mt-8 sm:mt-10 text-xs sm:text-sm">
+              <div class="flex items-center gap-2"><i class="fa-solid fa-star text-cream-200"></i><span><b class="font-display">৪.৯</b> <span class="text-white/60">রেটিং</span></span></div>
+              <div class="flex items-center gap-2"><i class="fa-solid fa-users text-cream-200"></i><span><b class="font-display">২,৪০০+</b> <span class="text-white/60">কাস্টমার</span></span></div>
+              <div class="flex items-center gap-2"><i class="fa-solid fa-truck text-cream-200"></i><span><b class="font-display">৬৪</b> <span class="text-white/60">জেলা</span></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>`).join('');
+  renderHeroDots();
+  startHeroTimer();
+}
+function renderHeroDots(){
+  const el = document.getElementById('heroDots');
+  if(!el) return;
+  el.innerHTML = heroes.map((_,i) => `<button onclick="goHero(${i})" class="hero-dot ${i===heroIdx?'active':''}" aria-label="স্লাইড ${i+1}"></button>`).join('');
+}
+function goHero(i){
+  heroIdx = i;
+  document.querySelectorAll('.hero-slide').forEach((s,idx) => s.classList.toggle('active', idx===i));
+  renderHeroDots();
+}
+function heroNext(){ goHero((heroIdx+1) % heroes.length); }
+function heroPrev(){ goHero((heroIdx-1+heroes.length) % heroes.length); }
+function startHeroTimer(){
+  if(heroTimer) clearInterval(heroTimer);
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  heroTimer = setInterval(() => { if(!heroPaused) heroNext(); }, 6000);
+}
+
+function getReviews(){ return storageGet(STORAGE.reviews, {}); }
+function saveReviews(data){ storageSet(STORAGE.reviews, data); }
+function getApprovedReviews(productId){
+  const userReviews = (getReviews()[productId] || []).filter(r => r.approved === true);
+  const defaults = (defaultReviews[productId] || []);
+  return [...defaults, ...userReviews];
+}
+function getPendingReviews(productId){
+  const all = getReviews();
+  return (all[productId] || []).filter(r => r.approved === false);
+}
+function addReview(productId, review){
+  const all = getReviews();
+  if(!all[productId]) all[productId] = [];
+  all[productId].push(review);
+  saveReviews(all);
+}
+function refreshProductReviewsUI(productId){
+  if(currentProductId !== productId) return;
+  const listEl = document.getElementById('productReviewList');
+  if(listEl) listEl.innerHTML = renderProductReviews(productId);
+  const approved = getApprovedReviews(productId);
+  const pending = getPendingReviews(productId);
+  const btn = document.querySelector('.product-tab-btn[data-tab="reviews"]');
+  if(btn) btn.innerHTML = `<i class="fa-solid fa-star text-amber-500 mr-1"></i> রিভিউ (${approved.length + pending.length})`;
+}
+function getAvgRating(productId){
+  const list = getApprovedReviews(productId);
+  if(!list.length) return null;
+  const sum = list.reduce((a,r) => a + r.rating, 0);
+  return (sum / list.length).toFixed(1);
+}
+function starsHTML(r){
+  const full = Math.round(r);
+  return `<span class="star text-[13px]">${'★'.repeat(full)}${'☆'.repeat(5-full)}</span> <span class="text-[11px] text-stone-500 ml-0.5">${r}</span>`;
+}
+function renderProductReviews(productId){
+  const approved = getApprovedReviews(productId);
+  const pending = getPendingReviews(productId);
+  if(!approved.length && !pending.length){
+    return `<div class="text-center py-10"><div class="w-16 h-16 bg-cream-100 rounded-full mx-auto flex items-center justify-center mb-3"><i class="fa-regular fa-star text-2xl text-stone-400"></i></div><p class="text-stone-600 text-sm font-semibold">এখনও কোনো রিভিউ নেই</p><p class="text-stone-400 text-[12px] mt-1">প্রথম রিভিউটি আপনিই দিন!</p></div>`;
+  }
+  let html = '';
+  approved.forEach(r => {
+    html += `<div class="flex gap-3 py-3 border-b border-cream-200/60 last:border-0"><div class="w-9 h-9 rounded-full bg-olive-100 text-forest-800 flex items-center justify-center text-[13px] font-bold shrink-0">${escapeHtml((r.name||'?').charAt(0).toUpperCase())}</div><div class="flex-1 min-w-0"><div class="flex items-center gap-2 flex-wrap"><b class="text-[13px] text-forest-800">${escapeHtml(r.name||'Anonymous')}</b><span class="text-[9px] bg-olive-100 text-forest-800 px-1.5 py-0.5 rounded font-bold">✓ Verified</span><span class="text-[10px] text-stone-400 ml-auto">${escapeHtml(r.date||'')}</span></div><div class="mt-0.5">${starsHTML(r.rating)}</div><p class="text-[12.5px] text-stone-700 mt-1.5 leading-relaxed break-words">${escapeHtml(r.text)}</p></div></div>`;
+  });
+  pending.forEach((r, idx) => {
+    html += `<div class="flex gap-3 py-3 border-b border-cream-200/60 last:border-0 bg-amber-50/60 rounded-lg px-2 my-1"><div class="w-9 h-9 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center text-[13px] font-bold shrink-0">${escapeHtml((r.name||'?').charAt(0).toUpperCase())}</div><div class="flex-1 min-w-0"><div class="flex items-center gap-2 flex-wrap"><b class="text-[13px] text-forest-800">${escapeHtml(r.name||'Anonymous')}</b><span class="text-[9px] bg-amber-200 text-amber-900 px-1.5 py-0.5 rounded font-bold">⏳ Pending</span><span class="text-[10px] text-stone-400 ml-auto">${escapeHtml(r.date||'')}</span></div><div class="mt-0.5">${starsHTML(r.rating)}</div><p class="text-[12.5px] text-stone-700 mt-1.5 leading-relaxed break-words">${escapeHtml(r.text)}</p><p class="text-[10.5px] text-amber-700 mt-1 italic"><i class="fa-solid fa-clock mr-1"></i>অ্যাডমিন অনুমোদনের অপেক্ষায়</p></div></div>`;
+  });
+  return html;
+}
+
+function getGlobalComments(){ return storageGet(STORAGE.globalComments, []); }
+function saveGlobalComments(list){ storageSet(STORAGE.globalComments, list); }
+function addGlobalComment(){
+  const name = (document.getElementById('cName')?.value || '').trim();
+  const text = (document.getElementById('cText')?.value || '').trim();
+  const nameErr = document.getElementById('cNameErr');
+  const textErr = document.getElementById('cTextErr');
+  nameErr?.classList.remove('show');
+  textErr?.classList.remove('show');
+  document.getElementById('cName')?.classList.remove('error');
+  document.getElementById('cText')?.classList.remove('error');
+  if(!name){ nameErr?.classList.add('show'); document.getElementById('cName')?.classList.add('error'); return; }
+  if(!text){ textErr?.classList.add('show'); document.getElementById('cText')?.classList.add('error'); return; }
+  const list = getGlobalComments();
+  list.push({name, text, date: new Date().toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'})});
+  saveGlobalComments(list);
+  document.getElementById('cName').value = '';
+  document.getElementById('cText').value = '';
+  renderGlobalComments();
+  showToast('✅ মন্তব্য পোস্ট হয়েছে', 'success');
+}
+function renderGlobalComments(){
+  const el = document.getElementById('commentList');
+  if(!el) return;
+  const list = getGlobalComments();
+  if(!list.length){ el.innerHTML = `<p class="text-center text-stone-400 text-xs py-3">এখনও কোনো মন্তব্য নেই</p>`; return; }
+  el.innerHTML = list.slice().reverse().map(c => `
+    <div class="flex gap-3 py-2.5 border-b border-cream-200/60 last:border-0">
+      <div class="w-8 h-8 rounded-full bg-olive-100 text-forest-700 flex items-center justify-center text-[12px] font-bold shrink-0">${escapeHtml((c.name||'?').charAt(0).toUpperCase())}</div>
+      <div class="flex-1">
+        <div class="flex items-center gap-2 flex-wrap">
+          <b class="text-[12.5px] text-forest-800">${escapeHtml(c.name)}</b>
+          <span class="text-[10px] text-stone-400">${c.date||''}</span>
+        </div>
+        <p class="text-[12.5px] text-stone-700 mt-0.5">${escapeHtml(c.text)}</p>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderProducts(){
+  const grid = document.getElementById('productGrid');
+  if(!grid) return;
+  const searchVal = (document.getElementById('searchInput')?.value || '').toLowerCase();
+  let list = products.filter(p => (currentCat==='all' || p.cat===currentCat) && (!searchVal || p.name.toLowerCase().includes(searchVal)));
+  if(!list.length){
+    grid.innerHTML = `<div class="col-span-full text-center py-16 text-stone-400"><i class="fa-solid fa-box-open text-4xl mb-3 block"></i><p class="text-sm">কোনো প্রোডাক্ট পাওয়া যায়নি।</p></div>`;
+    return;
+  }
+  grid.innerHTML = list.map(p => {
+    const off = Math.round((1 - p.price/p.old) * 100);
+    const inWish = wishlist.includes(p.id);
+    const avg = getAvgRating(p.id) || p.rating;
+    return `
+    <article class="product-card bg-white rounded-2xl overflow-hidden shadow-card reveal active border border-cream-200/60 group">
+      <div class="relative cursor-pointer overflow-hidden zoom-card" onclick="openProduct(${p.id})">
+        <img src="${p.img}" loading="lazy" class="w-full h-[160px] md:h-[210px] object-cover" alt="${escapeHtml(p.name)}">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition"></div>
+        <div class="absolute top-2 left-2 flex flex-col gap-1">
+          <span class="bg-rose-500 text-white text-[9.5px] font-bold px-1.5 py-0.5 rounded shadow">-${off}%</span>
+          ${p.badge ? `<span class="bg-forest-900/90 text-white text-[9px] font-bold px-1.5 py-0.5 rounded backdrop-blur">${p.badge}</span>` : ''}
+        </div>
+        <button onclick="event.stopPropagation();toggleWish(${p.id})" class="absolute top-2 right-2 w-8 h-8 bg-white/95 backdrop-blur rounded-full shadow flex items-center justify-center transition hover:scale-110 ${inWish?'text-rose-500':'text-stone-400'}" aria-label="উইশলিস্ট">
+          <i class="${inWish?'fa-solid':'fa-regular'} fa-heart text-xs"></i>
+        </button>
+      </div>
+      <div class="p-3">
+        <p class="text-[10px] text-olive-600 font-bold tracking-wide uppercase">${p.cat}</p>
+        <h3 class="font-semibold text-[12.5px] md:text-[13.5px] leading-snug mt-1 line-clamp-2 cursor-pointer hover:text-forest-700 transition" onclick="openProduct(${p.id})">${escapeHtml(p.name)}</h3>
+        <div class="mt-1.5">${starsHTML(avg)} <span class="text-[10px] text-stone-400">(${p.reviews})</span></div>
+        <div class="flex items-baseline gap-1.5 mt-2"><b class="text-[15px] md:text-[16px] text-forest-800 font-display">৳${p.price}</b><s class="text-stone-400 text-[10.5px]">৳${p.old}</s></div>
+        <div class="flex gap-1.5 mt-2">
+          <button onclick="addToCart(${p.id})" class="flex-1 bg-forest-800 hover:bg-forest-900 text-white py-2 rounded-full font-semibold text-[11.5px] transition flex items-center justify-center gap-1"><i class="fa-solid fa-bag-shopping text-[10px]"></i> Add</button>
+          <button onclick="openProduct(${p.id})" class="w-8 h-8 border border-cream-200 hover:border-olive-400 hover:text-forest-700 rounded-full transition flex items-center justify-center text-[11px]" aria-label="বিস্তারিত"><i class="fa-solid fa-expand"></i></button>
+        </div>
+      </div>
+    </article>`;
+  }).join('');
+}
+function setCat(c, el){
+  currentCat = c;
+  document.querySelectorAll('.cat-btn').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+  el.classList.add('active');
+  el.setAttribute('aria-selected','true');
+  renderProducts();
+}
+function filterProducts(){
+  const s = document.getElementById('searchInput')?.value || '';
+  const cb = document.getElementById('clearSearchBtn');
+  if(cb) cb.classList.toggle('hidden', !s);
+  renderProducts();
+}
+function clearSearch(){
+  const inp = document.getElementById('searchInput');
+  if(inp) inp.value = '';
+  document.getElementById('clearSearchBtn')?.classList.add('hidden');
+  renderProducts();
+}
+
+function addToCart(id, q=1){
+  q = parseInt(q) || 1;
+  const f = cart.find(c => c.id === id);
+  if(f) f.qty += q; else cart.push({id, qty:q});
+  storageSet(STORAGE.cart, cart);
+  updateCart();
+  showToast('✅ কার্টে অ্যাড হয়েছে!', 'success');
+}
+function cartQty(id, d){
+  const it = cart.find(c => c.id === id);
+  if(!it) return;
+  it.qty += d;
+  if(it.qty <= 0) cart = cart.filter(c => c.id !== id);
+  storageSet(STORAGE.cart, cart);
+  updateCart();
+}
+function removeCart(id){
+  cart = cart.filter(c => c.id !== id);
+  storageSet(STORAGE.cart, cart);
+  updateCart();
+}
+function updateCart(){
+  const cartCountEl = document.getElementById('cartCount');
+  const count = cart.reduce((a,c) => a + c.qty, 0);
+  if(cartCountEl) cartCountEl.innerText = count;
+
+  const totals = computeTotals();
+  const cartTotalEl = document.getElementById('cartTotal');
+  if(cartTotalEl) cartTotalEl.innerText = formatTk(totals.subtotal);
+
+  const shipBar = document.getElementById('shipBar');
+  if(shipBar){
+    if(cart.length){
+      shipBar.classList.remove('hidden');
+      const remaining = Math.max(0, CONFIG.freeDeliveryThreshold - totals.subtotal);
+      const pct = Math.min(100, (totals.subtotal/CONFIG.freeDeliveryThreshold)*100);
+      const fill = document.getElementById('shipFill');
+      if(fill) fill.style.width = pct + '%';
+      if(remaining > 0){
+        document.getElementById('shipMsg').innerHTML = `<i class="fa-solid fa-truck text-olive-600 mr-1"></i> আর <b>৳${remaining}</b> যোগ করলেই ফ্রি ডেলিভারি!`;
+        document.getElementById('shipAmt').innerText = pct.toFixed(0) + '%';
+      } else {
+        document.getElementById('shipMsg').innerHTML = `<i class="fa-solid fa-circle-check text-olive-600 mr-1"></i> ফ্রি ডেলিভারি আনলকড!`;
+        document.getElementById('shipAmt').innerText = '🎉';
+      }
+    } else shipBar.classList.add('hidden');
+  }
+
+  const sumSub = document.getElementById('sumSubtotal');
+  const sumDel = document.getElementById('sumDelivery');
+  const sumTot = document.getElementById('sumTotal');
+  const sumDiscRow = document.getElementById('sumDiscountRow');
+  const sumDisc = document.getElementById('sumDiscount');
+  if(sumSub) sumSub.innerText = formatTk(totals.subtotal);
+  if(sumDel) sumDel.innerText = totals.delivery === 0 ? 'ফ্রি ✓' : formatTk(totals.delivery);
+  if(sumTot) sumTot.innerText = formatTk(totals.total);
+  if(totals.discount > 0 && sumDiscRow && sumDisc){
+    sumDiscRow.classList.remove('hidden');
+    sumDisc.innerText = '-' + formatTk(totals.discount);
+  } else if(sumDiscRow){ sumDiscRow.classList.add('hidden'); }
+
+  const cartItemsEl = document.getElementById('cartItems');
+  if(cartItemsEl){
+    cartItemsEl.innerHTML = cart.length ? cart.map(c => {
+      const p = products.find(x => x.id === c.id);
+      if(!p) return '';
+      return `
+        <div class="flex gap-3 bg-cream-100/50 rounded-2xl p-3">
+          <img src="${p.img}" class="w-16 h-16 object-cover rounded-xl shrink-0" alt="${escapeHtml(p.name)}">
+          <div class="flex-1 min-w-0">
+            <b class="text-[12.5px] leading-tight block truncate">${escapeHtml(p.name)}</b>
+            <p class="text-forest-800 font-display font-bold text-sm mt-0.5">৳${p.price} <span class="text-stone-400 font-normal text-[11px]">× ${c.qty}</span></p>
+            <div class="flex items-center gap-1.5 mt-1.5">
+              <button onclick="cartQty(${c.id},-1)" class="w-6 h-6 border border-cream-300 rounded-full text-xs hover:border-olive-400 flex items-center justify-center">−</button>
+              <span class="text-xs font-semibold w-5 text-center">${c.qty}</span>
+              <button onclick="cartQty(${c.id},1)" class="w-6 h-6 border border-cream-300 rounded-full text-xs hover:border-olive-400 flex items-center justify-center">+</button>
+            </div>
+          </div>
+          <button onclick="removeCart(${c.id})" class="text-stone-400 hover:text-rose-500 self-start transition text-sm" aria-label="রিমুভ"><i class="fa-solid fa-trash"></i></button>
+        </div>`;
+    }).join('') : `
+      <div class="text-center py-12">
+        <div class="w-16 h-16 bg-cream-100 rounded-full mx-auto flex items-center justify-center mb-3"><i class="fa-solid fa-bag-shopping text-2xl text-stone-400"></i></div>
+        <p class="text-stone-600 font-semibold">কার্ট খালি</p>
+        <p class="text-stone-400 text-xs mt-1">প্রোডাক্ট যোগ করে শপিং শুরু করুন</p>
+        <button onclick="closeDrawer('cartDrawer');document.getElementById('products').scrollIntoView({behavior:'smooth'})" class="btn btn-primary mt-4 text-[13px]">শপিং শুরু করুন</button>
+      </div>`;
+  }
+
+  const form = document.getElementById('cartForm');
+  if(form){
+    form.style.opacity = cart.length ? '1' : '0.4';
+    form.style.pointerEvents = cart.length ? 'auto' : 'none';
+  }
+
+  renderPaymentPanel();
+  renderPromoUI();
+}
+
+function toggleWish(id){
+  if(wishlist.includes(id)){ wishlist = wishlist.filter(w => w !== id); showToast('উইশলিস্ট থেকে সরানো হয়েছে', 'info'); }
+  else { wishlist.push(id); showToast('❤️ উইশলিস্টে যোগ হয়েছে', 'success'); }
+  storageSet(STORAGE.wishlist, wishlist);
+  renderWishlist();
+  renderProducts();
+  updateMobileBadges();
+}
+function removeFromWishlist(id){
+  wishlist = wishlist.filter(w => w !== id);
+  storageSet(STORAGE.wishlist, wishlist);
+  renderWishlist(); renderProducts(); updateMobileBadges();
+  showToast('উইশলিস্ট থেকে সরানো হয়েছে', 'info');
+}
+function addFromWishlist(id){
+  addToCart(id);
+  wishlist = wishlist.filter(w => w !== id);
+  storageSet(STORAGE.wishlist, wishlist);
+  renderWishlist(); renderProducts(); updateMobileBadges();
+}
+function addAllWishToCart(){
+  if(!wishlist.length) return;
+  const count = wishlist.length;
+  wishlist.forEach(id => { const f = cart.find(c => c.id === id); if(f) f.qty += 1; else cart.push({id, qty:1}); });
+  wishlist = [];
+  storageSet(STORAGE.wishlist, wishlist);
+  storageSet(STORAGE.cart, cart);
+  updateCart(); renderWishlist(); renderProducts(); updateMobileBadges();
+  showToast(`✅ ${count}টি প্রোডাক্ট কার্টে যোগ হয়েছে`, 'success');
+}
+function clearWishlist(){
+  if(!wishlist.length) return;
+  const count = wishlist.length;
+  wishlist = [];
+  storageSet(STORAGE.wishlist, wishlist);
+  renderWishlist(); renderProducts(); updateMobileBadges();
+  showToast(`🗑️ ${count}টি প্রোডাক্ট রিমুভ হয়েছে`, 'info');
+}
+function renderWishlist(){
+  const container = document.getElementById('wishItems');
+  const actions = document.getElementById('wishActions');
+  const inlineCount = document.getElementById('wishCountInline');
+  const wishCountEl = document.getElementById('wishCount');
+  if(wishCountEl) wishCountEl.innerText = wishlist.length;
+  if(inlineCount) inlineCount.innerText = `(${wishlist.length})`;
+  if(!container) return;
+  if(!wishlist.length){
+    actions?.classList.add('hidden');
+    container.innerHTML = `
+      <div class="text-center py-12">
+        <div class="w-16 h-16 bg-rose-50 rounded-full mx-auto flex items-center justify-center mb-3"><i class="fa-regular fa-heart text-2xl text-rose-300"></i></div>
+        <p class="text-stone-600 font-semibold">উইশলিস্ট খালি</p>
+        <p class="text-stone-400 text-xs mt-1">পছন্দের প্রোডাক্টে ❤️ ক্লিক করুন</p>
+      </div>`;
+    return;
+  }
+  actions?.classList.remove('hidden');
+  container.innerHTML = wishlist.map(wid => {
+    const p = products.find(x => x.id === wid);
+    if(!p) return '';
+    return `
+      <div class="flex gap-3 bg-cream-100/50 rounded-2xl p-3 border border-cream-200/60">
+        <img src="${p.img}" class="w-16 h-16 object-cover rounded-xl shrink-0" alt="${escapeHtml(p.name)}">
+        <div class="flex-1 min-w-0">
+          <b class="text-[12.5px] block truncate">${escapeHtml(p.name)}</b>
+          <p class="text-forest-800 font-display font-bold text-sm mt-0.5">৳${p.price}</p>
+          <div class="flex gap-1.5 mt-1.5">
+            <button onclick="addFromWishlist(${p.id})" class="bg-forest-800 hover:bg-forest-900 text-white px-3 py-1 rounded-full text-[11px] font-semibold transition inline-flex items-center gap-1"><i class="fa-solid fa-bag-shopping text-[9px]"></i> Add</button>
+            <button onclick="removeFromWishlist(${p.id})" class="bg-white hover:bg-rose-50 text-rose-500 border border-cream-200 px-2.5 py-1 rounded-full text-[11px] font-semibold transition" aria-label="রিমুভ"><i class="fa-solid fa-trash text-[9px]"></i></button>
+          </div>
+        </div>
+      </div>`;
+  }).join('');
+}
+
+function openProduct(id){
+  currentProductId = id;
+  currentProductRating = 0;
+  qty = 1;
+  const p = products.find(x => x.id === id);
+  if(!p) return;
+  const approved = getApprovedReviews(id);
+  const pending = getPendingReviews(id);
+  const avg = getAvgRating(id) || p.rating;
+  const totalReviews = approved.length + p.reviews;
+  const modalContent = document.getElementById('modalContent');
+  if(!modalContent) return;
+  modalContent.innerHTML = `
+    <div class="grid md:grid-cols-2">
+      <div class="p-4 md:p-6 bg-cream-50">
+        <div class="relative rounded-2xl overflow-hidden bg-white shadow-soft">
+          <img src="${p.img}" class="w-full h-[240px] md:h-[360px] object-cover" alt="${escapeHtml(p.name)}">
+          ${p.badge ? `<span class="absolute top-3 left-3 bg-forest-800 text-white text-[10px] px-2.5 py-1 rounded-full font-bold">${p.badge}</span>` : ''}
+        </div>
+      </div>
+      <div class="p-5 md:p-7">
+        <span class="inline-block bg-olive-100 text-forest-800 px-3 py-1 rounded-full text-[11px] font-bold">${p.cat}</span>
+        <h2 class="text-[20px] md:text-[24px] font-display font-bold mt-3 leading-snug text-forest-800">${escapeHtml(p.name)}</h2>
+        <div class="mt-2 flex items-center gap-2">${starsHTML(avg)}<span class="text-xs text-stone-500">• ${totalReviews} রিভিউ</span></div>
+        <div class="flex items-baseline gap-2.5 mt-4 flex-wrap">
+          <b class="text-3xl text-forest-800 font-display">৳${p.price}</b>
+          <s class="text-stone-400 text-base">৳${p.old}</s>
+          <span class="bg-rose-50 text-rose-600 px-2.5 py-1 rounded-full text-[11px] font-bold">SAVE ৳${p.old-p.price}</span>
+        </div>
+        <p class="text-stone-700 mt-4 leading-relaxed text-[13.5px]">${escapeHtml(p.desc)} — ১০০% অর্গানিক, ল্যাব টেস্টেড, ভেজাল প্রমাণে টাকা ফেরত।</p>
+        <div class="mt-5">
+          <b class="text-sm text-forest-800">পরিমাণ:</b>
+          <div class="flex items-center gap-3 mt-2">
+            <button onclick="modalQtyChange(-1)" class="w-9 h-9 border border-cream-200 hover:border-olive-400 hover:text-forest-700 rounded-full text-lg transition">−</button>
+            <span id="qtyVal" class="font-display font-bold text-lg w-8 text-center">1</span>
+            <button onclick="modalQtyChange(1)" class="w-9 h-9 border border-cream-200 hover:border-olive-400 hover:text-forest-700 rounded-full text-lg transition">+</button>
+          </div>
+        </div>
+        <div class="hidden md:flex gap-2 mt-6">
+          <button onclick="addToCart(${p.id}, parseInt(document.getElementById('qtyVal').innerText));closeModal()" class="flex-1 bg-forest-800 hover:bg-forest-900 text-white py-3.5 rounded-full font-bold transition flex items-center justify-center gap-2"><i class="fa-solid fa-bag-shopping text-sm"></i> কার্টে অ্যাড করুন</button>
+          <button onclick="toggleWish(${p.id})" class="w-12 h-12 border border-cream-200 hover:border-rose-400 hover:text-rose-500 rounded-full transition text-lg flex items-center justify-center" aria-label="উইশলিস্ট"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="bg-cream-100/50 rounded-2xl p-4 mt-5 text-[12px] leading-relaxed text-stone-600">
+          <p class="flex items-start gap-2 mb-1.5"><i class="fa-solid fa-credit-card text-olive-600 mt-0.5"></i><span><b class="text-forest-800">পেমেন্ট:</b> COD • bKash • Nagad • Rocket • Upay</span></p>
+          <p class="flex items-start gap-2"><i class="fa-solid fa-truck-fast text-olive-600 mt-0.5"></i><span><b class="text-forest-800">ডেলিভারি:</b> ঢাকা ২৪ ঘণ্টা, সারা দেশ ৪৮ ঘণ্টা</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-cream-200 bg-cream-50/50 px-4 md:px-6 py-2 sticky bottom-0 z-10">
+      <div class="flex gap-1">
+        <button class="product-tab-btn active px-4 py-2.5 text-[13px] md:text-sm font-semibold text-stone-600 hover:text-forest-800 rounded-lg hover:bg-white transition" data-tab="reviews" onclick="switchProductTab('reviews')"><i class="fa-solid fa-star text-amber-500 mr-1"></i> রিভিউ (${approved.length + pending.length})</button>
+        <button class="product-tab-btn px-4 py-2.5 text-[13px] md:text-sm font-semibold text-stone-600 hover:text-forest-800 rounded-lg hover:bg-white transition" data-tab="comment" onclick="switchProductTab('comment')"><i class="fa-regular fa-comment-dots mr-1"></i> রিভিউ লিখুন</button>
+      </div>
+    </div>
+    <div id="productTab-reviews" class="product-tab-content active px-4 md:px-6 py-5 bg-white border-t border-cream-200"><div id="productReviewList">${renderProductReviews(id)}</div></div>
+    <div id="productTab-comment" class="product-tab-content px-4 md:px-6 py-5 bg-white border-t border-cream-200">
+      <h4 class="font-display font-bold text-[15px] mb-1 flex items-center gap-2 text-forest-800"><i class="fa-regular fa-pen-to-square text-olive-600"></i> আপনার রিভিউ লিখুন</h4>
+      <p class="text-stone-500 text-[12px] mb-4">অ্যাডমিন অনুমোদনের পর রিভিউটি প্রদর্শিত হবে</p>
+      <div class="mb-3">
+        <label class="text-[12px] font-semibold text-forest-800 block mb-1">রেটিং দিন *</label>
+        <div id="starRating" class="flex gap-1">${[1,2,3,4,5].map(i => `<span class="star-input" data-value="${i}" onclick="setProductRating(${i})" onmouseover="hoverStars(${i})" onmouseout="resetStars()">★</span>`).join('')}</div>
+        <input type="hidden" id="productRatingValue" value="0">
+      </div>
+      <input id="reviewerName" placeholder="আপনার নাম *" class="field mb-3 text-[13px]">
+      <textarea id="reviewerText" placeholder="প্রোডাক্ট সম্পর্কে আপনার মতামত লিখুন... *" rows="3" class="field text-[13px]"></textarea>
+      <button onclick="submitProductReview()" class="btn btn-primary mt-3 text-[13px] !py-3 w-full"><i class="fa-solid fa-paper-plane text-xs"></i> রিভিউ সাবমিট করুন</button>
+      <p class="text-[10.5px] text-stone-400 mt-2 text-center"><i class="fa-solid fa-circle-info mr-1"></i> রিভিউ অ্যাডমিন অনুমোদনের পর প্রকাশিত হবে</p>
+    </div>
+  `;
+  switchProductTab('reviews');
+  const stickyBar = document.getElementById('modalStickyBar');
+  if(stickyBar){
+    stickyBar.innerHTML = `
+      <div class="flex-1"><b class="text-lg text-forest-800 font-display">৳${p.price}</b><p class="text-[10px] text-stone-500 leading-none">৳${p.old} <s>এর বদলে</s></p></div>
+      <button onclick="addToCart(${p.id}, parseInt(document.getElementById('qtyVal').innerText));closeModal()" class="flex-1 bg-forest-800 hover:bg-forest-900 text-white py-3 rounded-full font-bold text-sm"><i class="fa-solid fa-bag-shopping mr-1"></i> কার্টে অ্যাড</button>`;
+  }
+  document.getElementById('productModal').classList.replace('hidden','flex');
+  document.body.style.overflow = 'hidden';
+}
+function modalQtyChange(d){ qty = Math.max(1, qty + d); const el = document.getElementById('qtyVal'); if(el) el.innerText = qty; }
+function closeModal(){ document.getElementById('productModal').classList.replace('flex','hidden'); document.body.style.overflow = ''; }
+function switchProductTab(tab){
+  document.querySelectorAll('.product-tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.product-tab-content').forEach(c => c.classList.remove('active'));
+  const btn = document.querySelector(`.product-tab-btn[data-tab="${tab}"]`);
+  const content = document.getElementById(`productTab-${tab}`);
+  if(btn) btn.classList.add('active');
+  if(content) content.classList.add('active');
+}
+function setProductRating(value){
+  currentProductRating = value;
+  const hidden = document.getElementById('productRatingValue');
+  if(hidden) hidden.value = value;
+  document.querySelectorAll('#starRating .star-input').forEach((s, idx) => {
+    if(idx < value) s.classList.add('active');
+    else s.classList.remove('active');
+  });
+}
+function hoverStars(value){
+  document.querySelectorAll('#starRating .star-input').forEach((s, idx) => {
+    s.style.color = idx < value ? '#f59e0b' : '#ddd4c0';
+  });
+}
+function resetStars(){
+  document.querySelectorAll('#starRating .star-input').forEach((s, idx) => {
+    s.style.color = idx < currentProductRating ? '#f59e0b' : '#ddd4c0';
+  });
+}
+function submitProductReview(){
+  if(!currentProductId){ showToast('প্রোডাক্ট পাওয়া যায়নি', 'error'); return; }
+  const name = (document.getElementById('reviewerName')?.value || '').trim();
+  const text = (document.getElementById('reviewerText')?.value || '').trim();
+  if(currentProductRating < 1){ showToast('রেটিং দিন (১-৫ স্টার)', 'error'); return; }
+  if(!name){ showToast('আপনার নাম লিখুন', 'error'); return; }
+  if(!text){ showToast('আপনার মতামত লিখুন', 'error'); return; }
+  const review = { name, text, rating: currentProductRating, date: new Date().toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'}), approved: false };
+  addReview(currentProductId, review);
+  refreshProductReviewsUI(currentProductId);
+  const reviewTabBtn = document.querySelector('.product-tab-btn[data-tab="reviews"]');
+  if(reviewTabBtn){
+    const approved = getApprovedReviews(currentProductId);
+    const pending = getPendingReviews(currentProductId);
+    reviewTabBtn.innerHTML = `<i class="fa-solid fa-star text-amber-500 mr-1"></i> রিভিউ (${approved.length + pending.length})`;
+  }
+  document.getElementById('reviewerName').value = '';
+  document.getElementById('reviewerText').value = '';
+  currentProductRating = 0;
+  setProductRating(0);
+  showToast('✅ রিভিউ সাবমিট হয়েছে! অ্যাডমিন অনুমোদনের পর দেখা যাবে', 'success');
+}
+
+function renderUpcoming(){
+  const grid = document.getElementById('upcomingGrid');
+  if(!grid) return;
+  grid.innerHTML = upcomingProducts.map(u => `
+    <div class="bg-white rounded-2xl overflow-hidden shadow-card reveal border border-cream-200/60 group">
+      <div class="relative h-40 overflow-hidden zoom-card">
+        <img src="${u.img}" class="h-full w-full object-cover" alt="${escapeHtml(u.name)}" loading="lazy">
+        <span class="absolute top-2 left-2 bg-earth/90 text-white text-[10px] font-bold px-2 py-1 rounded-full">শীঘ্রই</span>
+      </div>
+      <div class="p-3.5">
+        <b class="text-[13.5px] leading-tight block">${escapeHtml(u.name)}</b>
+        <p class="text-[11.5px] text-stone-500 mt-1"><i class="fa-regular fa-calendar mr-1"></i>${u.date}</p>
+        <button onclick="notifyMe(this)" class="mt-3 w-full bg-forest-800 hover:bg-forest-900 text-white py-2 rounded-full font-semibold text-[12px] transition"><i class="fa-regular fa-bell mr-1"></i> Notify Me</button>
+      </div>
+    </div>`).join('');
+}
+function notifyMe(btn){
+  btn.innerHTML = '<i class="fa-solid fa-check mr-1"></i> নোটিফাইড';
+  btn.classList.add('bg-forest-700');
+  btn.disabled = true;
+  showToast('✅ আপনাকে জানানো হবে!', 'success');
+}
+
+function renderHomeReviews(){
+  const track = document.getElementById('reviewTrack');
+  if(!track) return;
+  track.innerHTML = homeReviews.map(r => `
+    <div class="w-full flex-shrink-0 px-2">
+      <div class="bg-white rounded-3xl shadow-card p-6 md:p-8 border border-cream-200/60">
+        <div class="flex gap-1 mb-3">${'★'.repeat(r.stars).split('').map(()=>'<span class="star text-lg">★</span>').join('')}</div>
+        <p class="text-stone-700 leading-relaxed text-[14px] md:text-[15px]">"${escapeHtml(r.text)}"</p>
+        <div class="flex items-center gap-3 mt-5">
+          <img src="${r.img}" class="w-11 h-11 rounded-full object-cover" alt="${escapeHtml(r.name)}">
+          <div><b class="block text-[13.5px]">${escapeHtml(r.name)}</b><p class="text-[11.5px] text-stone-500">${escapeHtml(r.city)}</p></div>
+        </div>
+      </div>
+    </div>`).join('');
+  updateHomeReviewsSlider();
+}
+function updateHomeReviewsSlider(){
+  const track = document.getElementById('reviewTrack');
+  if(track) track.style.transform = `translateX(-${homeReviewIdx * 100}%)`;
+}
+function reviewNext(){ homeReviewIdx = (homeReviewIdx + 1) % homeReviews.length; updateHomeReviewsSlider(); }
+function reviewPrev(){ homeReviewIdx = (homeReviewIdx - 1 + homeReviews.length) % homeReviews.length; updateHomeReviewsSlider(); }
+
+function subscribeNewsletter(btn){
+  const inp = document.getElementById('newsletterEmail');
+  const msg = document.getElementById('newsletterMsg');
+  if(!inp || !msg) return;
+  const email = inp.value.trim();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+    msg.textContent = '❌ সঠিক ইমেইল দিন';
+    msg.className = 'text-[12px] text-center md:text-left mt-1 text-rose-300 w-full';
+    msg.classList.remove('hidden');
+    return;
+  }
+  const list = storageGet(STORAGE.newsletter, []);
+  if(!list.includes(email)) list.push(email);
+  storageSet(STORAGE.newsletter, list);
+  msg.textContent = '✅ ধন্যবাদ! সাবস্ক্রাইব সম্পন্ন হয়েছে';
+  msg.className = 'text-[12px] text-center md:text-left mt-1 text-green-300 w-full';
+  msg.classList.remove('hidden');
+  inp.value = '';
+  showToast('✅ সাবস্ক্রাইব সম্পন্ন', 'success');
+}
+
+function openDrawer(id){
+  const el = document.getElementById(id);
+  if(!el) return;
+  el.classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+  if(id === 'cartDrawer') updateCart();
+  if(id === 'wishlistDrawer') renderWishlist();
+}
+function closeDrawer(id){
+  const el = document.getElementById(id);
+  if(!el) return;
+  el.classList.add('hidden');
+  document.body.style.overflow = '';
+}
+
+function renderPaymentPanel(){
+  const select = document.getElementById('payMethod');
+  if(!select) return;
+  const method = select.value;
+  const cfg = PAY_CONFIG[method];
+  const panel = document.getElementById('mobilePayPanel');
+  const inner = document.getElementById('mobilePayInner');
+  if(!panel || !inner) return;
+  const preserved = (lastPaymentMethod === method) ? (document.getElementById('paymentRef')?.value || '') : '';
+  lastPaymentMethod = method;
+  if(!cfg || !cart.length){ panel.classList.add('hidden'); inner.innerHTML = ''; return; }
+  const { total } = computeTotals();
+  if(cfg.type === 'mobile'){
+    inner.innerHTML = `
+      <div class="rounded-2xl border overflow-hidden" style="border-color:${cfg.color}33;background:${cfg.bg}">
+        <div class="flex items-center gap-2.5 px-4 pt-4 pb-3">
+          <div class="w-9 h-9 rounded-xl flex items-center justify-center text-white text-[11px] font-extrabold font-display shrink-0" style="background:${cfg.color}">${cfg.shortName}</div>
+          <div class="flex-1 min-w-0"><b class="text-[13.5px] block leading-tight" style="color:${cfg.color}">${cfg.name} পেমেন্ট</b><p class="text-[11px] text-stone-600 leading-tight">${cfg.subtitle}</p></div>
+        </div>
+        <div class="px-4 pb-4 space-y-2.5">
+          <div class="bg-white rounded-xl p-2.5 flex items-center justify-between border border-cream-200">
+            <div><p class="text-[9.5px] text-stone-500 font-bold uppercase tracking-wider">Send Money To</p><p class="font-display font-bold text-[14px] text-forest-800">${cfg.numberDisplay}</p></div>
+            <button onclick="copyText('${cfg.numberRaw}', this)" class="w-8 h-8 rounded-full bg-cream-100 hover:bg-olive-100 text-stone-600 hover:text-forest-700 flex items-center justify-center transition text-xs" aria-label="কপি"><i class="fa-solid fa-copy"></i></button>
+          </div>
+          <div class="bg-white rounded-xl p-2.5 border border-cream-200"><p class="text-[9.5px] text-stone-500 font-bold uppercase tracking-wider">Amount</p><p class="font-display font-bold text-[15px] text-forest-800">৳${total}</p></div>
+          <div class="bg-white rounded-xl p-2.5 border border-cream-200">
+            <p class="text-[9.5px] text-stone-500 font-bold uppercase tracking-wider">Steps</p>
+            <ol class="mt-1 text-[11px] text-stone-600 space-y-0.5">${cfg.steps.map((s,i) => `<li>${i+1}. ${s.replace('{total}', total)}</li>`).join('')}</ol>
+          </div>
+          <div>
+            <label class="text-[11px] font-bold text-forest-800 mb-1 block">Transaction ID *</label>
+            <input id="paymentRef" placeholder="যেমন: 9F2K3L8M" class="field text-[13px]" value="${escapeHtml(preserved)}">
+          </div>
+        </div>
+      </div>`;
+    panel.classList.remove('hidden');
+  } else if(cfg.type === 'bank'){
+    inner.innerHTML = `
+      <div class="rounded-2xl border overflow-hidden" style="border-color:${cfg.color}33;background:${cfg.bg}">
+        <div class="flex items-center gap-2.5 px-4 pt-4 pb-3">
+          <div class="w-9 h-9 rounded-xl flex items-center justify-center text-white text-[11px] font-extrabold font-display shrink-0" style="background:${cfg.color}">${cfg.shortName}</div>
+          <div class="flex-1 min-w-0"><b class="text-[13.5px] block leading-tight" style="color:${cfg.color}">${cfg.name}</b><p class="text-[11px] text-stone-600 leading-tight">${cfg.subtitle}</p></div>
+        </div>
+        <div class="px-4 pb-4 space-y-2.5">
+          <div class="bg-white rounded-xl p-2.5 border border-cream-200 space-y-1">
+            <div class="flex justify-between text-[11px]"><span class="text-stone-500">ব্যাংক</span><b class="text-forest-800">${cfg.bank}</b></div>
+            <div class="flex justify-between text-[11px]"><span class="text-stone-500">অ্যাকাউন্ট নাম</span><b class="text-forest-800">${cfg.accountName}</b></div>
+            <div class="flex justify-between text-[11px]"><span class="text-stone-500">অ্যাকাউন্ট নং</span><b class="text-forest-800 font-mono">${cfg.accountNo}</b></div>
+            <div class="flex justify-between text-[11px]"><span class="text-stone-500">শাখা</span><b class="text-forest-800">${cfg.branch}</b></div>
+            <div class="flex justify-between text-[11px]"><span class="text-stone-500">রাউটিং</span><b class="text-forest-800 font-mono">${cfg.routing}</b></div>
+          </div>
+          <div class="bg-white rounded-xl p-2.5 border border-cream-200"><p class="text-[9.5px] text-stone-500 font-bold uppercase tracking-wider">Amount</p><p class="font-display font-bold text-[15px] text-forest-800">৳${total}</p></div>
+          <div>
+            <label class="text-[11px] font-bold text-forest-800 mb-1 block">Transaction Reference *</label>
+            <input id="paymentRef" placeholder="যেমন: TXN-ABC12345" class="field text-[13px]" value="${escapeHtml(preserved)}">
+          </div>
+        </div>
+      </div>`;
+    panel.classList.remove('hidden');
+  } else {
+    panel.classList.add('hidden');
+    inner.innerHTML = '';
+  }
+}
+
+function validateCheckoutFields(){
+  let ok = true;
+  const name = document.getElementById('custName');
+  const phone = document.getElementById('custPhone');
+  const addr = document.getElementById('custAddress');
+  ['custName','custPhone','custAddress'].forEach(id => {
+    document.getElementById(id)?.classList.remove('error');
+    document.getElementById(id + 'Err')?.classList.remove('show');
+  });
+  if(!name.value.trim() || name.value.trim().length < 2){
+    name.classList.add('error'); document.getElementById('custNameErr')?.classList.add('show'); ok = false;
+  }
+  const phoneVal = phone.value.replace(/\D/g,'');
+  if(phoneVal.length !== 11 || !phoneVal.startsWith('01')){
+    phone.classList.add('error'); document.getElementById('custPhoneErr')?.classList.add('show'); ok = false;
+  }
+  if(!addr.value.trim() || addr.value.trim().length < 8){
+    addr.classList.add('error'); document.getElementById('custAddressErr')?.classList.add('show'); ok = false;
+  }
+  if(!ok){ showToast('ফর্মে ভুল আছে, চেক করুন', 'error'); }
+  return ok;
+}
+
+function checkout(){
+  if(!cart.length){ showToast('⚠️ কার্ট খালি!', 'error'); return; }
+  if(!validateCheckoutFields()) return;
+  const name = document.getElementById('custName').value.trim();
+  const phone = document.getElementById('custPhone').value.trim();
+  const address = document.getElementById('custAddress').value.trim();
+  const payMethod = document.getElementById('payMethod').value;
+  const cfg = PAY_CONFIG[payMethod];
+  let paymentRef = '';
+  if(cfg){
+    const refInput = document.getElementById('paymentRef');
+    paymentRef = (refInput?.value || '').trim();
+    const label = cfg.type === 'mobile' ? 'Transaction ID' : 'Transaction Reference';
+    if(!paymentRef){ showToast(`⚠️ ${label} দিন`, 'error'); refInput?.focus(); return; }
+    if(cfg.refPattern && !cfg.refPattern.test(paymentRef)){
+      showToast(`⚠️ ${label} সঠিক ফরম্যাটে দিন`, 'error'); refInput?.focus(); return;
+    }
+  }
+  const totals = computeTotals();
+  pendingOrder = {
+    orderId: 'SP-' + Math.floor(1000 + Math.random()*9000),
+    orderDate: new Date().toLocaleString('en-GB', {dateStyle:'medium', timeStyle:'short'}),
+    name, phone, address,
+    payMethod, paymentType: cfg?.type || 'cod',
+    paymentRef: paymentRef,
+    items: cart.map(c => { const p = products.find(x => x.id === c.id); return {id:p.id, name:p.name, price:p.price, qty:c.qty, img:p.img}; }),
+    subtotal: totals.subtotal, delivery: totals.delivery, discount: totals.discount, total: totals.total, promo: totals.promo
+  };
+  showPreview();
+}
+
+function showPreview(){
+  if(!pendingOrder) return;
+  const d = pendingOrder;
+  const body = document.getElementById('previewBody');
+  if(!body) return;
+  body.innerHTML = `
+    <div class="bg-cream-100 rounded-2xl p-4 border border-cream-200 mb-4">
+      <div class="flex justify-between items-start">
+        <div>
+          <p class="text-[10px] font-bold text-olive-600 uppercase tracking-wider">Order Voucher</p>
+          <p class="font-display font-extrabold text-lg text-forest-800">${d.orderId}</p>
+          <p class="text-[11px] text-stone-500 mt-0.5">${d.orderDate}</p>
+        </div>
+        <div class="text-right">
+          <p class="text-[10px] font-bold text-stone-500 uppercase tracking-wider">Total</p>
+          <p class="font-display font-extrabold text-2xl text-forest-800">৳${d.total}</p>
+        </div>
+      </div>
+    </div>
+    <div class="mb-4">
+      <h4 class="font-display font-bold text-sm mb-2 flex items-center gap-2 text-forest-800"><i class="fa-solid fa-user text-olive-600"></i> কাস্টমার তথ্য</h4>
+      <div class="bg-cream-50 rounded-xl p-3 text-[12.5px] space-y-1">
+        <p><b>নাম:</b> ${escapeHtml(d.name)}</p>
+        <p><b>ফোন:</b> ${escapeHtml(d.phone)}</p>
+        <p><b>ঠিকানা:</b> ${escapeHtml(d.address)}</p>
+      </div>
+    </div>
+    <div class="mb-4">
+      <h4 class="font-display font-bold text-sm mb-2 flex items-center gap-2 text-forest-800"><i class="fa-solid fa-bag-shopping text-olive-600"></i> প্রোডাক্ট (${d.items.length})</h4>
+      <div class="space-y-2">
+        ${d.items.map(it => `
+          <div class="flex gap-2.5 bg-cream-50 rounded-xl p-2">
+            <img src="${it.img}" class="w-11 h-11 rounded-lg object-cover shrink-0" alt="">
+            <div class="flex-1 min-w-0 text-[12px]">
+              <b class="block truncate">${escapeHtml(it.name)}</b>
+              <p class="text-stone-500">৳${it.price} × ${it.qty}</p>
+            </div>
+            <b class="text-forest-700 text-[13px] self-center">৳${it.price * it.qty}</b>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+    <div class="mb-4">
+      <h4 class="font-display font-bold text-sm mb-2 flex items-center gap-2 text-forest-800"><i class="fa-solid fa-credit-card text-olive-600"></i> পেমেন্ট</h4>
+      <div class="bg-earth/10 border border-earth/20 rounded-xl p-3 text-[12.5px]">
+        <p><b>মেথড:</b> ${d.payMethod}</p>
+        ${d.paymentRef ? `<p class="mt-0.5"><b>Ref:</b> <span class="font-mono">${escapeHtml(d.paymentRef)}</span></p>` : ''}
+      </div>
+    </div>
+    <div class="bg-cream-50 rounded-xl p-3 text-[13px] space-y-1.5">
+      <div class="flex justify-between"><span class="text-stone-600">সাবটোটাল</span><b>৳${d.subtotal}</b></div>
+      ${d.discount > 0 ? `<div class="flex justify-between text-green-700"><span>প্রোমো ছাড়</span><b>-৳${d.discount}</b></div>` : ''}
+      <div class="flex justify-between"><span class="text-stone-600">ডেলিভারি</span><b>${d.delivery===0 ? '<span class="text-green-700">ফ্রি ✓</span>' : '৳'+d.delivery}</b></div>
+      <div class="border-t border-cream-300 pt-1.5 flex justify-between text-forest-800"><b>সর্বমোট</b><b class="font-display">৳${d.total}</b></div>
+    </div>
+  `;
+  document.getElementById('previewModal').classList.replace('hidden','flex');
+  document.body.style.overflow = 'hidden';
+}
+function closePreview(keepOrder){
+  document.getElementById('previewModal').classList.replace('flex','hidden');
+  if(!keepOrder) pendingOrder = null;
+  document.body.style.overflow = '';
+}
+
+function fillInvoiceData(d){
+  const setText = (id, val) => { const el = document.getElementById(id); if(el) el.innerText = val; };
+  setText('invOrderId', d.orderId);
+  setText('invOrderDate', d.orderDate);
+  setText('invPayment', d.payMethod);
+  setText('invCustomerName', d.name);
+  setText('invCustomerPhone', d.phone);
+  setText('invCustomerAddress', d.address);
+  setText('invItemCount', `(${d.items.length})`);
+  const payCfg = PAY_CONFIG[d.payMethod];
+  const payBox = document.getElementById('invPaymentBox');
+  if(payBox){
+    if(d.paymentType === 'mobile'){
+      payBox.innerHTML = `<div style="font-size:9.5px;font-weight:800;color:#B77B42;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px;">Payment Info</div><div style="font-size:12px;line-height:1.7;"><div style="font-weight:700;color:#1c1917;">${d.payMethod}</div><div style="color:#57534e;">মার্চেন্ট: ${payCfg.numberDisplay}</div><div style="color:#57534e;">TxnID: <b style="font-family:monospace;">${escapeHtml(d.paymentRef||'—')}</b></div><div style="color:#B77B42;font-weight:800;margin-top:3px;">৳${d.total}</div><div style="color:#92400e;font-size:10px;margin-top:2px;">⏳ যাচাই পেন্ডিং</div></div>`;
+    } else if(d.paymentType === 'bank'){
+      payBox.innerHTML = `<div style="font-size:9.5px;font-weight:800;color:#B77B42;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px;">Payment Info</div><div style="font-size:11.5px;line-height:1.6;"><div style="font-weight:700;color:#1c1917;">${d.payMethod}</div><div style="color:#57534e;">${payCfg.bank}</div><div style="color:#57534e;">A/C: <b style="font-family:monospace;">${payCfg.accountNo}</b></div><div style="color:#57534e;">Ref: <b style="font-family:monospace;">${escapeHtml(d.paymentRef||'—')}</b></div><div style="color:#B77B42;font-weight:800;margin-top:3px;">৳${d.total}</div><div style="color:#92400e;font-size:10px;margin-top:2px;">⏳ যাচাই পেন্ডিং</div></div>`;
+    } else {
+      payBox.innerHTML = `<div style="font-size:9.5px;font-weight:800;color:#B77B42;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px;">Payment Info</div><div style="font-size:12px;line-height:1.7;"><div style="font-weight:700;color:#1c1917;">ক্যাশ অন ডেলিভারি</div><div style="color:#57534e;">পণ্য হাতে পেয়ে টাকা পরিশোধ করবেন</div><div style="color:#B77B42;font-weight:800;margin-top:3px;">৳${d.total}</div></div>`;
+    }
+  }
+  const itemsEl = document.getElementById('invItems');
+  if(itemsEl){
+    itemsEl.innerHTML = d.items.map((it,i) => `
+      <div style="display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid #f5f5f4;${i===d.items.length-1?'border-bottom:none;':''}">
+        <span style="font-family:Sora,sans-serif;font-weight:800;color:#a8a29e;font-size:11px;width:18px;">${String(i+1).padStart(2,'0')}</span>
+        <div style="flex:1;min-width:0;"><div style="font-size:12px;font-weight:700;color:#1c1917;line-height:1.3;">${escapeHtml(it.name)}</div><div style="font-size:10.5px;color:#78716c;margin-top:1px;">৳${it.price} × ${it.qty}</div></div>
+        <span style="font-family:Sora,sans-serif;font-weight:800;color:#263D2B;font-size:13px;">৳${it.price * it.qty}</span>
+      </div>
+    `).join('');
+  }
+  const totalsEl = document.getElementById('invTotals');
+  if(totalsEl){
+    totalsEl.innerHTML = `
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:#57534e;margin-bottom:6px;"><span>সাবটোটাল</span><span style="color:#1c1917;font-weight:700;">৳${d.subtotal}</span></div>
+      ${d.discount > 0 ? `<div style="display:flex;justify-content:space-between;font-size:12px;color:#16a34a;margin-bottom:6px;"><span>প্রোমো ছাড়</span><span style="font-weight:700;">-৳${d.discount}</span></div>` : ''}
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:#57534e;margin-bottom:8px;padding-bottom:8px;border-bottom:1px dashed #d6d3d1;"><span>ডেলিভারি</span><span style="${d.delivery===0?'color:#16a34a;font-weight:800;':'color:#1c1917;font-weight:700;'}">${d.delivery===0?'ফ্রি ✓':'৳'+d.delivery}</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;"><span style="font-size:11px;font-weight:800;color:#263D2B;text-transform:uppercase;letter-spacing:1px;">সর্বমোট</span><span style="font-family:Sora,sans-serif;font-size:19px;font-weight:800;color:#263D2B;">৳${d.total}</span></div>
+    `;
+  }
+}
+
+async function confirmOrder(mode = 'pdf'){
+  if(!pendingOrder) return;
+  const btn = mode === 'pdf' ? document.getElementById('confirmOrderBtn') : document.getElementById('confirmWaBtn');
+  if(!btn) return;
+  const orig = btn.innerHTML;
+  btn.innerHTML = '<i class="fa-solid fa-spinner spin text-xs"></i> ' + (mode === 'pdf' ? 'PDF তৈরি হচ্ছে...' : 'প্রস্তুত হচ্ছে...');
+  btn.disabled = true;
+
+  const d = pendingOrder;
+
+  try {
+    /* STEP 1: লোগো dataURL তৈরি */
+    let logoDataURL = '';
+    try {
+      logoDataURL = await getLogoDataURL();
+      console.log('✅ Logo loaded OK');
+    } catch(e){
+      console.warn('Logo load failed, using fallback:', e);
+      logoDataURL = generateFallbackLogo();
+    }
+
+    /* STEP 2: সব invoice images → dataURL */
+    const invLogo = document.getElementById('invLogoImg');
+    if(invLogo){ invLogo.src = logoDataURL; invLogo.removeAttribute('crossorigin'); }
+    document.querySelectorAll('#invoiceTemplate img[data-watermark]').forEach(img => {
+      img.src = logoDataURL;
+      img.removeAttribute('crossorigin');
+    });
+    const previewLogo = document.getElementById('previewLogoImg');
+    if(previewLogo) previewLogo.src = logoDataURL;
+
+    /* STEP 3: invoice ডেটা ফিল */
+    fillInvoiceData(d);
+
+    /* STEP 4: WhatsApp-only mode */
+    if(mode === 'wa'){
+      openWhatsApp(buildOrderWhatsAppMessage(d));
+      showToast('✅ WhatsApp খোলা হচ্ছে', 'success');
+      clearAfterOrder();
+      closePreview(false);
+      return;
+    }
+
+    /* STEP 5: সব image লোড হওয়ার অপেক্ষা */
+    await ensureInvoiceImagesLoaded();
+    await new Promise(r => setTimeout(r, 500));
+
+    /* STEP 6: invoice সাময়িকভাবে দৃশ্যমান করো */
+    const invoiceEl = document.getElementById('invoiceTemplate');
+    if(!invoiceEl) throw new Error('invoiceTemplate element not found');
+    const wrap = invoiceEl.parentElement;
+    const origStyle = {
+      position: wrap.style.position,
+      left: wrap.style.left,
+      top: wrap.style.top,
+      transform: wrap.style.transform,
+      visibility: wrap.style.visibility,
+      zIndex: wrap.style.zIndex
+    };
+    wrap.style.position = 'fixed';
+    wrap.style.left = '0';
+    wrap.style.top = '0';
+    wrap.style.transform = 'none';
+    wrap.style.visibility = 'visible';
+    wrap.style.zIndex = '-1';
+
+    /* STEP 7: html2canvas */
+    let canvas;
+    try {
+      canvas = await html2canvas(invoiceEl, {
+        scale: 2,
+        useCORS: true,
+        allowTaint: false,
+        backgroundColor: '#ffffff',
+        logging: false,
+        imageTimeout: 20000,
+        width: 794,
+        windowWidth: 794,
+        scrollX: 0,
+        scrollY: 0
+      });
+    } catch(err){
+      Object.assign(wrap.style, origStyle);
+      throw new Error('html2canvas failed: ' + err.message);
+    }
+
+    /* STEP 8: canvas → JPEG */
+    let imgData;
+    try {
+      imgData = canvas.toDataURL('image/jpeg', 0.92);
+    } catch(err){
+      Object.assign(wrap.style, origStyle);
+      throw new Error('toDataURL failed (CORS?): ' + err.message);
+    }
+
+    /* STEP 9: jsPDF */
+    const { jsPDF } = window.jspdf;
+    const pdf = new jsPDF('p', 'mm', 'a4');
+    const pageW = pdf.internal.pageSize.getWidth();
+    const pageH = pdf.internal.pageSize.getHeight();
+    const imgH = (canvas.height * pageW) / canvas.width;
+    if(imgH > pageH){
+      const totalPages = Math.ceil(imgH / pageH);
+      for(let i = 0; i < totalPages; i++){
+        if(i > 0) pdf.addPage();
+        pdf.addImage(imgData, 'JPEG', 0, -(i * pageH), pageW, imgH);
+      }
+    } else {
+      pdf.addImage(imgData, 'JPEG', 0, 0, pageW, imgH);
+    }
+    pdf.save(`Shopner-Ponno-Invoice-${d.orderId}.pdf`);
+
+    /* STEP 10: restore + clear + WhatsApp */
+    Object.assign(wrap.style, origStyle);
+    clearAfterOrder();
+    closePreview(true);
+    showToast('✅ অর্ডার কনফার্ম ও PDF ডাউনলোড হয়েছে!', 'success');
+    setTimeout(() => openWhatsApp(buildOrderWhatsAppMessage(d)), 600);
+
+  } catch(err){
+    console.error('❌ PDF error:', err);
+    const msg = String(err.message || err);
+    if(msg.includes('Tainted') || msg.includes('toDataURL')){
+      showToast('❌ লোগো CORS সমস্যা — GitHub লোগো পাবলিক করুন', 'error');
+    } else if(msg.includes('html2canvas')){
+      showToast('❌ html2canvas সমস্যা — কনসোল দেখুন', 'error');
+    } else if(msg.includes('invoiceTemplate')){
+      showToast('❌ Invoice element পাওয়া যায়নি', 'error');
+    } else {
+      showToast('❌ PDF সমস্যা: ' + msg.slice(0, 50), 'error');
+    }
+  } finally {
+    btn.innerHTML = orig;
+    btn.disabled = false;
+  }
+}
+
+function clearAfterOrder(){
+  cart = [];
+  storageSet(STORAGE.cart, cart);
+  appliedPromo = null;
+  storageSet(STORAGE.promo, null);
+  updateCart();
+}
+
+function buildOrderWhatsAppMessage(d){
+  let msg = '🌿 *নতুন অর্ডার — Shopner Ponno*\n';
+  msg += '━━━━━━━━━━━━━━━\n';
+  msg += `🆔 *ভাউচার নং:* ${d.orderId}\n`;
+  msg += `📅 *তারিখ:* ${d.orderDate}\n`;
+  msg += '━━━━━━━━━━━━━━━\n\n';
+  msg += '*🛒 প্রোডাক্ট তালিকা:*\n';
+  d.items.forEach((it, i) => {
+    msg += `${i+1}. ${it.name}\n`;
+    msg += `   ৳${it.price} × ${it.qty} = *৳${it.price * it.qty}*\n`;
+  });
+  msg += '\n━━━━━━━━━━━━━━━\n';
+  msg += `সাবটোটাল: ৳${d.subtotal}\n`;
+  if(d.discount > 0) msg += `প্রোমো ছাড়: -৳${d.discount}\n`;
+  msg += `ডেলিভারি: ${d.delivery === 0 ? 'ফ্রি ✓' : '৳' + d.delivery}\n`;
+  msg += `*সর্বমোট: ৳${d.total}*\n`;
+  msg += '━━━━━━━━━━━━━━━\n\n';
+  msg += '*💳 পেমেন্ট তথ্য:*\n';
+  msg += `মেথড: *${d.payMethod}*\n`;
+  msg += `ভাউচার নং: *${d.orderId}*\n`;
+  if(d.paymentType === 'mobile'){
+    const cfg = PAY_CONFIG[d.payMethod];
+    msg += `মার্চেন্ট নম্বর: *${cfg ? cfg.numberDisplay : 'N/A'}*\n`;
+    msg += `Transaction ID: *${d.paymentRef || 'N/A'}*\n`;
+    msg += `পরিমাণ: *৳${d.total}*\n`;
+    msg += `⏳ _পেমেন্ট যাচাই পেন্ডিং_\n`;
+  } else if(d.paymentType === 'bank'){
+    const cfg = PAY_CONFIG[d.payMethod];
+    msg += `ব্যাংক: *${cfg.bank}*\n`;
+    msg += `অ্যাকাউন্ট নম্বর: *${cfg.accountNo}*\n`;
+    msg += `Reference: *${d.paymentRef || 'N/A'}*\n`;
+    msg += `পরিমাণ: *৳${d.total}*\n`;
+  } else {
+    msg += `পরিমাণ: *৳${d.total}*\n`;
+    msg += `_পণ্য হাতে পেয়ে টাকা পরিশোধ করবেন_\n`;
+  }
+  msg += '\n━━━━━━━━━━━━━━━\n';
+  msg += '*👤 কাস্টমার তথ্য:*\n';
+  msg += `নাম: *${d.name}*\n`;
+  msg += `ফোন: *${d.phone}*\n`;
+  msg += `ঠিকানা: *${d.address}*\n`;
+  msg += '\n━━━━━━━━━━━━━━━\n';
+  msg += '📎 PDF ভাউচার ডিভাইসে ডাউনলোড হয়েছে\n';
+  msg += '🙏 অর্ডারটি কনফার্ম করুন প্লিজ।';
+  return msg;
+}
+
+function orderViaWhatsApp(){
+  if(!cart.length){ showToast('⚠️ কার্ট খালি!', 'error'); return; }
+  if(!validateCheckoutFields()) return;
+  const name = document.getElementById('custName').value.trim();
+  const phone = document.getElementById('custPhone').value.trim();
+  const address = document.getElementById('custAddress').value.trim();
+  const payMethod = document.getElementById('payMethod').value;
+  const cfg = PAY_CONFIG[payMethod];
+  let paymentRef = '';
+  if(cfg){
+    const refInput = document.getElementById('paymentRef');
+    paymentRef = (refInput?.value || '').trim();
+    const label = cfg.type === 'mobile' ? 'Transaction ID' : 'Transaction Reference';
+    if(!paymentRef){ showToast(`⚠️ ${label} দিন`, 'error'); return; }
+  }
+  const totals = computeTotals();
+  const orderData = {
+    orderId: 'SP-' + Math.floor(1000 + Math.random()*9000),
+    orderDate: new Date().toLocaleString('en-GB', {dateStyle:'medium', timeStyle:'short'}),
+    name, phone, address, payMethod,
+    paymentType: cfg?.type || 'cod',
+    paymentRef: paymentRef,
+    items: cart.map(c => { const p = products.find(x => x.id === c.id); return {id:p.id, name:p.name, price:p.price, qty:c.qty}; }),
+    subtotal: totals.subtotal, delivery: totals.delivery, discount: totals.discount, total: totals.total
+  };
+  openWhatsApp(buildOrderWhatsAppMessage(orderData));
+}
+
+function initScroll(){
+  const header = document.getElementById('siteHeader');
+  const scrollProg = document.getElementById('scrollProgress');
+  const scrollTop = document.getElementById('scrollTop');
+  window.addEventListener('scroll', () => {
+    const sc = window.scrollY;
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    if(scrollProg) scrollProg.style.width = (sc / h * 100) + '%';
+    if(header) header.classList.toggle('scrolled', sc > 20);
+    if(scrollTop){
+      scrollTop.classList.toggle('opacity-0', sc < 400);
+      scrollTop.classList.toggle('pointer-events-none', sc < 400);
+      scrollTop.classList.toggle('translate-y-4', sc < 400);
+    }
+  });
+  const sections = ['home','products','about','reviews','upcoming','contact'];
+  const navLinks = document.querySelectorAll('.nav-link');
+  window.addEventListener('scroll', () => {
+    let current = 'home';
+    sections.forEach(id => {
+      const el = document.getElementById(id);
+      if(el && window.scrollY >= el.offsetTop - 120) current = id;
+    });
+    navLinks.forEach(l => {
+      l.classList.toggle('active', l.getAttribute('href') === '#' + current);
+    });
+  });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  renderHero();
+  renderProducts();
+  renderUpcoming();
+  renderWishlist();
+  renderHomeReviews();
+  renderGlobalComments();
+  updateCart();
+  renderPromoUI();
+  initScroll();
+  updateMobileBadges();
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('active'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  window.addEventListener('resize', () => {
+    if(cart.length) renderPaymentPanel();
+  });
+});
+</script>
+</body>
+</html>
